@@ -69,7 +69,7 @@ Vacancy Rate % = DIVIDE ( AVERAGE ( mart_market_cma_year[vacancy_rate] ), 100 )
 Rent to Income % = AVERAGE ( mart_market_cma_year[rent_to_income_2br] )
 Over 30% Affordability Line = IF ( [Rent to Income %] > 0.30, 1, 0 )
 Completions = SUM ( mart_market_cma_year[completions] )
-Completions per 100 New Residents = AVERAGE ( mart_market_cma_year[completions_per_100_new_residents] )
+Completions per 100 New Residents (3y) = AVERAGE ( mart_market_cma_year[completions_per_100_new_residents_3y] )
 2BR Rent Growth % = AVERAGE ( mart_market_cma_year[rent_growth_2br] )
 5Y Mortgage Rate % = DIVIDE ( AVERAGE ( mart_market_cma_year[mortgage_5y_pct] ), 100 )
 

@@ -93,7 +93,43 @@ portfolio.
 
 ## What it found
 
-The findings are written in [the case study](docs/case_study.md) from the data CI downloaded.
+From the real data (CMHC October surveys to 2025, tax-based family income to 2023). The full
+write-up is in [the case study](docs/case_study.md).
+
+**1. Rent outran income in all 15 metros.** From 2019 to 2023 the average purpose-built
+2-bedroom rent rose faster than median family income everywhere. Calgary is the widest gap:
+rent +31%, income +9%. Halifax: +35% against +16%. Toronto: +25% against +15%, taking a
+2-bedroom from 21% to 23% of the median family's income. Renters earn less than that median,
+so their real share is higher.
+
+![Rent as a share of income, 2019 and 2023, by metro](docs/img/rent_to_income.png)
+
+**2. Since 2023 the market has loosened everywhere.** Vacancy rose in all 15 metros from 2023
+to 2025: Toronto from 1.4% to 3.0%, Calgary from 1.4% to 5.0%, Kelowna from 1.3% to 6.3%.
+Rent growth slowed most in the GTA: Toronto's 2-bedroom rent rose 4% over those two years and
+Hamilton's 2.5%, while Montréal's and Québec City's still rose about 23%.
+
+![2-bedroom rent and vacancy for four metros, as two separate charts](docs/img/rent_and_vacancy.png)
+
+**3. The GTA's next supply gap is already in the starts.** Over 2023–2025, Toronto completed 24
+homes per 100 new residents and Oshawa 15, against a rule of thumb of about 40. Housing starts,
+the homes that will finish in two to four years, fell 45% from 2023 to 2025 in both. In
+Montréal, Calgary and Edmonton they rose by 41% to 82%.
+
+![Homes completed per 100 added residents, 2023–2025, by metro](docs/img/supply.png)
+
+**4. For the fictional landlord, the upside is locked behind rent control.** Its in-place rents
+are $2.78M a year below market. Rent-controlled units are 69% of its occupied units but hold
+88% of that gap. With about 18% of units turning over a year, it can only capture the gap
+slowly, so once the model's assumed asking rents flatten, same-property NOI growth drops from
+5.0% in 2023 to 2.1% in 2024 and 2025.
+
+![Loss-to-lease by building, split by rent-controlled and exempt](docs/img/loss_to_lease.png)
+
+**5. The messy exports were caught, not passed on.** 37 duplicate rent-roll rows, one building's
+July 2023 export in cents (124 rows), and five leases that end before they start. Each is
+fixed and logged in `mart_data_quality`, and the rent roll then reconciles to the ledger to the
+dollar in every month.
 
 ## Run it
 

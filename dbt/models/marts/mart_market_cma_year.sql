@@ -79,8 +79,13 @@ select
     -- understates the burden on renters (see the README's limits).
     12 * avg_rent_2br / median_family_income                                 as rent_to_income_2br,
     population - lag(population) over w                                      as population_growth,
-    completions / nullif(population - lag(population) over w, 0) * 100      as completions_per_100_new_residents,
+    -- Over three years, because one year's population change can be tiny or negative (2021).
+    -- Left empty when population did not grow, where the ratio has no meaning.
+    case when population - lag(population, 3) over w > 0 and count(completions) over w3 = 3
+         then sum(completions) over w3 / (population - lag(population, 3) over w) * 100
+    end                                                                      as completions_per_100_new_residents_3y,
     nhpi_avg / lag(nhpi_avg) over w - 1                                      as nhpi_growth
 from joined
-window w as (partition by cma_code order by year)
+window w as (partition by cma_code order by year),
+       w3 as (partition by cma_code order by year rows between 2 preceding and current row)
 order by cma_code, year

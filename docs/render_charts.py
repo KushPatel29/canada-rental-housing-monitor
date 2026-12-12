@@ -35,25 +35,43 @@ def source(fig, text: str) -> None:
     fig.text(0.01, -0.02, text, fontsize=7.5, color=INK2, ha="left", va="top")
 
 
+def spread(values: list[float], gap: float) -> list[float]:
+    """Nudge end-of-line label positions apart so that no two are closer than gap."""
+    order = sorted(range(len(values)), key=lambda i: values[i])
+    out = list(values)
+    for prev, cur in zip(order, order[1:], strict=False):
+        if out[cur] - out[prev] < gap:
+            out[cur] = out[prev] + gap
+    return out
+
+
 def rent_to_income(m: pd.DataFrame) -> None:
     d = m.dropna(subset=["rent_to_income_2br"])
     if d.empty:
         return
-    year = int(d["year"].max())
-    d = d[d["year"] == year].sort_values("rent_to_income_2br")
-    fig, ax = plt.subplots(figsize=(7.2, 4.6))
-    colors = [BLUE if f else GREY for f in d["in_operator_footprint"]]
-    ax.barh(d["cma_name"], d["rent_to_income_2br"] * 100, color=colors, height=0.62)
-    ax.axvline(30, color=ORANGE, lw=1.5)
-    ax.text(30.4, -0.9, "30% of income", color=INK2, fontsize=8, va="bottom")
-    for y, v in enumerate(d["rent_to_income_2br"] * 100):
-        ax.text(v + 0.4, y, f"{v:.0f}%", va="center", fontsize=8, color=INK)
+    last = int(d["year"].max())
+    first = last - 4
+    p = d[d["year"].isin([first, last])].pivot(index="cma_name", columns="year", values="rent_to_income_2br")
+    p = p.dropna().sort_values(last) * 100
+    fig, ax = plt.subplots(figsize=(7.2, 4.8))
+    y = range(len(p))
+    ax.hlines(y, p[first], p[last], color=GRID, lw=3, zorder=1)
+    ax.scatter(p[first], y, s=42, color=GREY, zorder=2, edgecolor="white", linewidth=1.5)
+    ax.scatter(p[last], y, s=42, color=BLUE, zorder=3, edgecolor="white", linewidth=1.5)
+    for i, (_, row) in enumerate(p.iterrows()):
+        ax.text(row[last] + 0.35, i, f"{row[last]:.0f}%", va="center", fontsize=8)
+    top = len(p) - 1
+    ax.annotate(str(first), (p[first].iloc[-1], top), xytext=(0, 9), textcoords="offset points",
+                ha="center", fontsize=8, color=INK2)
+    ax.annotate(str(last), (p[last].iloc[-1], top), xytext=(0, 9), textcoords="offset points",
+                ha="center", fontsize=8, color=BLUE)
+    ax.set_yticks(list(y), p.index)
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("Average 2-bedroom rent, a year, as a share of median family income (%)")
-    title(ax, f"Rent against income, {year}",
-          "Blue: the CMAs where the fictional operator owns buildings")
-    source(fig, "Sources: CMHC Rental Market Survey (StatCan 34-10-0133); StatCan 11-10-0009 (tax data). "
-                "Income is median total income of all census families, before tax; renters earn less.")
+    title(ax, f"Rent took a bigger share of income in every metro, {first} to {last}",
+          "Purpose-built 2-bedroom rent against the median census family's total income")
+    source(fig, "Sources: CMHC Rental Market Survey (StatCan 34-10-0133); StatCan 11-10-0009 (tax data, latest "
+                f"{last}). Renters earn less than the median family, so their real share is higher.")
     fig.savefig(IMG / "rent_to_income.png")
     plt.close(fig)
 
@@ -64,16 +82,16 @@ def rent_and_vacancy(m: pd.DataFrame) -> None:
     if d.empty:
         return
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.9))
-    for name, color in pick.items():
-        s = d[d["cma_name"] == name].sort_values("year")
-        axes[0].plot(s["year"], s["avg_rent_2br"], color=color, lw=2)
-        axes[0].annotate(name, (s["year"].iloc[-1], s["avg_rent_2br"].iloc[-1]), xytext=(4, 0),
-                         textcoords="offset points", va="center", fontsize=8, color=INK)
-        v = s.dropna(subset=["vacancy_rate"])
-        axes[1].plot(v["year"], v["vacancy_rate"], color=color, lw=2)
-        if len(v):
-            axes[1].annotate(name, (v["year"].iloc[-1], v["vacancy_rate"].iloc[-1]), xytext=(4, 0),
-                             textcoords="offset points", va="center", fontsize=8, color=INK)
+    for ax, col, gap in [(axes[0], "avg_rent_2br", 45), (axes[1], "vacancy_rate", 0.42)]:
+        ends = []
+        for name, color in pick.items():
+            s = d[d["cma_name"] == name].dropna(subset=[col]).sort_values("year")
+            if s.empty:
+                continue
+            ax.plot(s["year"], s[col], color=color, lw=2)
+            ends.append((name, s["year"].iloc[-1], s[col].iloc[-1]))
+        for (name, x, _), y in zip(ends, spread([e[2] for e in ends], gap), strict=True):
+            ax.text(x + 0.15, y, name, va="center", fontsize=8, color=INK)
     axes[1].axhline(3, color=INK2, lw=1, ls="--")
     axes[1].text(d["year"].min(), 3.1, "3%: roughly balanced", fontsize=8, color=INK2, va="bottom")
     title(axes[0], "Average 2-bedroom rent", "Dollars a month, October survey")
@@ -87,30 +105,24 @@ def rent_and_vacancy(m: pd.DataFrame) -> None:
 
 
 def supply(m: pd.DataFrame) -> None:
-    m = m.sort_values(["cma_code", "year"]).copy()
-    m["new_residents"] = m.groupby("cma_code")["population"].diff()
-    d = m.dropna(subset=["completions", "new_residents"])
+    col = "completions_per_100_new_residents_3y"
+    d = m.dropna(subset=[col])
     if d.empty:
         return
-    last = sorted(d["year"].unique())[-3:]
-    d = d[d["year"].isin(last)].groupby(["cma_name", "in_operator_footprint"], as_index=False)[
-        ["completions", "new_residents"]].sum()
-    d = d[d["new_residents"] > 0]
-    d["per100"] = d["completions"] / d["new_residents"] * 100
-    d = d.sort_values("per100")
+    year = int(d["year"].max())
+    d = d[d["year"] == year].sort_values(col)
     fig, ax = plt.subplots(figsize=(7.2, 4.6))
-    ax.barh(d["cma_name"], d["per100"], color=[BLUE if f else GREY for f in d["in_operator_footprint"]],
-            height=0.62)
-    for y, v in enumerate(d["per100"]):
+    ax.barh(d["cma_name"], d[col], color=[BLUE if f else GREY for f in d["in_operator_footprint"]], height=0.62)
+    for y, v in enumerate(d[col]):
         ax.text(v + 0.4, y, f"{v:.0f}", va="center", fontsize=8)
     ax.axvline(40, color=ORANGE, lw=1.5)
-    ax.text(40.5, -0.9, "about 1 home per 2.5 people", fontsize=8, color=INK2, va="bottom")
+    ax.text(40.5, -0.9, "1 home per 2.5 people", fontsize=8, color=INK2, va="bottom")
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("Homes completed per 100 added residents")
-    title(ax, f"Is supply keeping up? {last[0]}-{last[-1]}",
+    title(ax, f"Is supply keeping up? {year - 2}-{year}",
           "Completions of all dwelling types against population growth, three years combined")
-    source(fig, "Sources: CMHC starts and completions (StatCan 34-10-0154); population estimates "
-                "(StatCan 17-10-0148). The 2.5 line is average household size, a rule of thumb.")
+    source(fig, "Sources: CMHC starts and completions (StatCan 34-10-0154); population estimates (StatCan "
+                "17-10-0148). 2.5 is roughly the average household size, so 40 is a rule of thumb.")
     fig.savefig(IMG / "supply.png")
     plt.close(fig)
 
