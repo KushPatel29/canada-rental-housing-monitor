@@ -106,14 +106,15 @@ make all          # fetch → silver → synthetic → gold (dbt build) → test
 
 - CMHC's survey covers purpose-built rentals only, not condos rented out or basement suites, and
   it is taken in October.
-- Rent-to-income uses median after-tax income of all families and unattached persons. Renters
-  earn less than that, so the real burden on renters is higher than shown.
+- Rent-to-income uses the median total income (before tax) of all census families, from tax
+  returns (StatCan 11-10-0009), which lags rents by about two years. Renters earn less than the
+  median family, so the real burden on renters is higher than shown.
 - The operator, its buildings and its tenants are fictional. Its results show what the model can
   measure, not what any real landlord earns.
 
 ## Sources and licence
 
-Statistics Canada tables 34-10-0133, 34-10-0127, 34-10-0154, 17-10-0148, 11-10-0190 and
+Statistics Canada tables 34-10-0133, 34-10-0127, 34-10-0154, 17-10-0148, 11-10-0009 and
 18-10-0205 (Statistics Canada Open Licence; CMHC is the source of the rental and housing
 start tables). Bank of Canada Valet series V80691335 and V39079. Ontario rent increase
 guidelines from ontario.ca. Code under the MIT licence.

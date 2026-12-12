@@ -60,11 +60,10 @@ def _rows(pid: str, rng: np.random.Generator) -> pd.DataFrame:
                         out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Gender": g, "Age group": a,
                                     "VALUE": int(1_000_000 * base * 1.02 ** i)})
         elif pid == "11100009":
-            for c in ["Median after-tax income", "Median total income"]:
-                for f in ["Census families including couple families and lone-parent families", "Couple families"]:
-                    for i, y in enumerate(annual):
-                        out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Income characteristics": c,
-                                    "Family type": f, "VALUE": int(60000 * base * 1.03 ** i)})
+            for c in ["Median total income, all families", "Median total income, couple families"]:
+                for i, y in enumerate(annual):
+                    out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Family characteristics": c,
+                                "VALUE": int(60000 * base * 1.03 ** i)})
         elif pid == "18100205":
             for k in ["Total (house and land)", "House only"]:
                 for i, mth in enumerate(monthly):

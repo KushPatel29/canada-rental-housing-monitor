@@ -112,12 +112,8 @@ STATCAN_TABLES: dict[str, dict] = {
         "title_has": ["income"],
         "frequency": "annual",
         "filters": {
-            "Family type": [
-                "Census families including couple families and lone-parent families",
-                "All census families",
-                "Total all families",
-            ],
-            "Income characteristics": ["Median after-tax income", "Median total income"],
+            # Census families (couples and one-parent families); total income before tax.
+            "Family characteristics": ["Median total income, all families"],
         },
         "keep_dims": [],
         "value_range": (10_000, 300_000),

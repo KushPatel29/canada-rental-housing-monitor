@@ -51,7 +51,7 @@ joined as (
         r.avg_rent_2br,
         v.vacancy_rate,
         p.population,
-        i.median_after_tax_income,
+        i.median_family_income,
         case when st.months = 12 then st.starts end              as starts,
         case when co.months = 12 then co.completions end         as completions,
         n.nhpi_avg,
@@ -75,9 +75,9 @@ select
     avg_rent_2br / lag(avg_rent_2br) over w - 1                              as rent_growth_2br,
     vacancy_rate - 3.0                                                       as vacancy_gap_to_balanced,
     -- CMHC's affordability yardstick: housing costs under 30% of income. Income here is the
-    -- median for all families and unattached persons, not renters only, so this understates
-    -- the burden on renters (see the README's limits).
-    12 * avg_rent_2br / median_after_tax_income                              as rent_to_income_2br,
+    -- median total income of all census families (tax data), not renters only, so this
+    -- understates the burden on renters (see the README's limits).
+    12 * avg_rent_2br / median_family_income                                 as rent_to_income_2br,
     population - lag(population) over w                                      as population_growth,
     completions / nullif(population - lag(population) over w, 0) * 100      as completions_per_100_new_residents,
     nhpi_avg / lag(nhpi_avg) over w - 1                                      as nhpi_growth

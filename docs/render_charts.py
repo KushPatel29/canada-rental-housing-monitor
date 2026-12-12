@@ -49,11 +49,11 @@ def rent_to_income(m: pd.DataFrame) -> None:
     for y, v in enumerate(d["rent_to_income_2br"] * 100):
         ax.text(v + 0.4, y, f"{v:.0f}%", va="center", fontsize=8, color=INK)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Average 2-bedroom rent, a year, as a share of median after-tax family income (%)")
+    ax.set_xlabel("Average 2-bedroom rent, a year, as a share of median family income (%)")
     title(ax, f"Rent against income, {year}",
           "Blue: the CMAs where the fictional operator owns buildings")
-    source(fig, "Sources: CMHC Rental Market Survey (StatCan 34-10-0133); StatCan 11-10-0190. "
-                "Income is for all families and unattached persons, not renters only.")
+    source(fig, "Sources: CMHC Rental Market Survey (StatCan 34-10-0133); StatCan 11-10-0009 (tax data). "
+                "Income is median total income of all census families, before tax; renters earn less.")
     fig.savefig(IMG / "rent_to_income.png")
     plt.close(fig)
 
