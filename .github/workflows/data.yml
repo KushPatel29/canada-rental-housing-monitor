@@ -42,7 +42,7 @@ jobs:
           cat step.log
       - name: Silver (contracts)
         run: |
-          python pipeline/extract.py > step.log 2>&1 || { tail -n 6 step.log | tr '\n' ' ' | sed 's/^/::error title=extract::/'; echo; exit 1; }
+          python pipeline/extract.py > step.log 2>&1 || { cat step.log; tail -n 1 step.log | sed 's/^/::error title=extract::/'; exit 1; }
           cat step.log
       - name: Synthetic operator
         run: python synthetic/generate_portfolio.py

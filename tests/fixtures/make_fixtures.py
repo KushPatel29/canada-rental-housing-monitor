@@ -52,7 +52,7 @@ def _rows(pid: str, rng: np.random.Generator) -> pd.DataFrame:
                 for t in ["Total units", "Single-detached units"]:
                     for mth in monthly:
                         out.append({"REF_DATE": mth, "GEO": geo, "DGUID": dguid, "Housing estimates": est,
-                                    "Type of dwelling unit": t, "VALUE": int(rng.integers(100, 3000) * base)})
+                                    "Type of unit": t, "VALUE": int(rng.integers(100, 3000) * base)})
         elif pid == "17100148":
             for g in ["Total - gender", "Men+"]:
                 for a in ["All ages", "0 to 4 years"]:

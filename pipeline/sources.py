@@ -75,7 +75,7 @@ STATCAN_TABLES: dict[str, dict] = {
         "frequency": "monthly",
         "filters": {
             "Housing estimates": ["Housing starts"],
-            "Type of dwelling unit": ["Total units"],
+            "Type of unit": ["Total units"],
         },
         "keep_dims": [],
         "value_range": (0, 20000),
@@ -87,7 +87,7 @@ STATCAN_TABLES: dict[str, dict] = {
         "frequency": "monthly",
         "filters": {
             "Housing estimates": ["Housing completions"],
-            "Type of dwelling unit": ["Total units"],
+            "Type of unit": ["Total units"],
         },
         "keep_dims": [],
         "value_range": (0, 20000),

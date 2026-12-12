@@ -146,21 +146,46 @@ def extract_boc(name: str, path: Path) -> pd.DataFrame:
     return df
 
 
+def profile(df: pd.DataFrame, title: str) -> str:
+    """A compact description of a table, printed when its contract fails, to fix the contract fast."""
+    dims = [c for c in df.columns if c not in STANDARD]
+    lines = [f"    title: {title[:160]}", f"    REF_DATE: {df['REF_DATE'].min()} .. {df['REF_DATE'].max()}"]
+    for d in dims:
+        members = sorted(df[d].dropna().astype(str).unique())
+        lines.append(f"    {d} ({len(members)}): {members[:30]}")
+    codes = cma_code(df["DGUID"]).dropna().unique()
+    lines.append(f"    target CMAs present: {sorted(set(codes) & set(TARGET_CMAS))}")
+    return "\n".join(lines)
+
+
 def main(raw: Path = RAW, silver: Path = SILVER) -> None:
     silver.mkdir(parents=True, exist_ok=True)
     cache: dict[str, tuple[pd.DataFrame, str]] = {}
+    failures: list[str] = []
     for name, spec in STATCAN_TABLES.items():
         pid = spec["pid"]
         if pid not in cache:
             cache[pid] = read_statcan_zip(raw / f"statcan_{pid}.zip")
         df, title = cache[pid]
-        out = apply_contract(name, df.copy(), title)
+        try:
+            out = apply_contract(name, df.copy(), title)
+        except ContractError as err:
+            failures.append(str(err))
+            print(f"  FAILED {err}\n{profile(df, title)}")
+            continue
         out.to_csv(silver / f"{name}.csv", index=False, lineterminator="\n")
         print(f"  silver/{name}.csv: {len(out):,} rows")
     for name, spec in BOC_SERIES.items():
-        out = extract_boc(name, raw / f"boc_{spec['series']}.json")
+        try:
+            out = extract_boc(name, raw / f"boc_{spec['series']}.json")
+        except ContractError as err:
+            failures.append(str(err))
+            print(f"  FAILED {err}")
+            continue
         out.to_csv(silver / f"{name}.csv", index=False, lineterminator="\n")
         print(f"  silver/{name}.csv: {len(out):,} rows")
+    if failures:
+        raise ContractError(f"{len(failures)} contract(s) failed: " + " | ".join(failures))
 
 
 if __name__ == "__main__":
