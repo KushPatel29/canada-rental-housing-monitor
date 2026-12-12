@@ -1,0 +1,13 @@
+property_id,property_name,municipality,cma_code,year_built,first_occupied,rent_controlled,unit_count
+P01,Lakeview Towers,Toronto,535,1968,1968-06-01,true,212
+P02,Danforth Court,Toronto,535,1972,1972-06-01,true,96
+P03,Parkdale Gardens,Toronto,535,1964,1964-06-01,true,140
+P04,Liberty Lofts,Toronto,535,2021,2021-09-01,false,180
+P05,Erin Mills Place,Mississauga,535,1985,1985-06-01,true,158
+P06,Bramalea Commons,Brampton,535,1979,1979-06-01,true,124
+P07,Square One Residences,Mississauga,535,2020,2020-09-01,false,210
+P08,Stoney Creek Terrace,Hamilton,537,1976,1976-06-01,true,110
+P09,Westdale Manor,Hamilton,537,1962,1962-06-01,true,64
+P10,Harbour Lights,Hamilton,537,2022,2022-09-01,false,120
+P11,Simcoe Street Apartments,Oshawa,532,1970,1970-06-01,true,88
+P12,Taunton Ridge,Oshawa,532,1990,1990-06-01,true,102

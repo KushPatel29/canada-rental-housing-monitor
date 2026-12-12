@@ -1,0 +1,45 @@
+{
+  "fetched_at": "2026-12-12T20:03:48Z",
+  "files": {
+    "statcan_11100009.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/11100009-eng.zip",
+      "bytes": 1754488,
+      "sha256": "e9f4a8e885e1085f210909578a795145b4dab49e77e2f98b1d51aa4e8570fb25"
+    },
+    "statcan_17100148.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100148-eng.zip",
+      "bytes": 22688780,
+      "sha256": "7b007a0ff50bb1bad6a041093c3c71502c095f2516d20c961d9c26ed55b327d5"
+    },
+    "statcan_18100205.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100205-eng.zip",
+      "bytes": 357096,
+      "sha256": "25d6c7b5aa4fd819dc4618b1e5ae2be35d6e9d4e75ccb0dda96027151f79e426"
+    },
+    "statcan_34100127.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100127-eng.zip",
+      "bytes": 12649,
+      "sha256": "a2fb176b5e40b44dc23317eb2d0cb9ba013ad8b499e041a788ce7708be5b93ee"
+    },
+    "statcan_34100133.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100133-eng.zip",
+      "bytes": 1545574,
+      "sha256": "9085a5bdbcdd2f29a4235175a65d940d7b84346a09548a974ffff26fbf0523b2"
+    },
+    "statcan_34100154.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100154-eng.zip",
+      "bytes": 4282808,
+      "sha256": "7fbf6a3a9e300491ddc0c769c0bf85b2489520b84a50438a9441ac14ae2b5554"
+    },
+    "boc_V80691335.json": {
+      "url": "https://www.bankofcanada.ca/valet/observations/V80691335/json?start_date=2015-01-01",
+      "bytes": 75974,
+      "sha256": "6abc46588e39ddd9379655e69ac3fcbca6ddde1a4378f6743f9a1b5d56aa0684"
+    },
+    "boc_V39079.json": {
+      "url": "https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2015-01-01",
+      "bytes": 366710,
+      "sha256": "3818c5bdf72470f1ddb5ca80b0bf6a6d91afcd0100fe60970c3477f2ff91074b"
+    }
+  }
+}

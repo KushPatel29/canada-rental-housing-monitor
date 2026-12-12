@@ -1,0 +1,1605 @@
+unit_id,property_id,unit_type,sq_ft,cma_code,rent_controlled
+P01-0101,P01,Bachelor,443,535,true
+P01-0102,P01,Bachelor,417,535,true
+P01-0103,P01,Bachelor,421,535,true
+P01-0104,P01,Bachelor,441,535,true
+P01-0105,P01,Bachelor,430,535,true
+P01-0106,P01,Bachelor,406,535,true
+P01-0107,P01,Bachelor,445,535,true
+P01-0108,P01,Bachelor,442,535,true
+P01-0109,P01,Bachelor,410,535,true
+P01-0110,P01,Bachelor,426,535,true
+P01-0111,P01,Bachelor,415,535,true
+P01-0112,P01,Bachelor,405,535,true
+P01-0201,P01,Bachelor,410,535,true
+P01-0202,P01,Bachelor,461,535,true
+P01-0203,P01,Bachelor,409,535,true
+P01-0204,P01,Bachelor,460,535,true
+P01-0205,P01,Bachelor,405,535,true
+P01-0206,P01,Bachelor,433,535,true
+P01-0207,P01,Bachelor,423,535,true
+P01-0208,P01,Bachelor,431,535,true
+P01-0209,P01,Bachelor,443,535,true
+P01-0210,P01,Bachelor,409,535,true
+P01-0211,P01,Bachelor,405,535,true
+P01-0212,P01,Bachelor,393,535,true
+P01-0301,P01,Bachelor,445,535,true
+P01-0302,P01,Bachelor,446,535,true
+P01-0303,P01,Bachelor,448,535,true
+P01-0304,P01,Bachelor,408,535,true
+P01-0305,P01,Bachelor,403,535,true
+P01-0306,P01,Bachelor,405,535,true
+P01-0307,P01,Bachelor,384,535,true
+P01-0308,P01,Bachelor,378,535,true
+P01-0309,P01,Bachelor,419,535,true
+P01-0310,P01,1 Bedroom,636,535,true
+P01-0311,P01,1 Bedroom,572,535,true
+P01-0312,P01,1 Bedroom,655,535,true
+P01-0401,P01,1 Bedroom,637,535,true
+P01-0402,P01,1 Bedroom,664,535,true
+P01-0403,P01,1 Bedroom,658,535,true
+P01-0404,P01,1 Bedroom,589,535,true
+P01-0405,P01,1 Bedroom,622,535,true
+P01-0406,P01,1 Bedroom,660,535,true
+P01-0407,P01,1 Bedroom,609,535,true
+P01-0408,P01,1 Bedroom,597,535,true
+P01-0409,P01,1 Bedroom,598,535,true
+P01-0410,P01,1 Bedroom,659,535,true
+P01-0411,P01,1 Bedroom,643,535,true
+P01-0412,P01,1 Bedroom,610,535,true
+P01-0501,P01,1 Bedroom,577,535,true
+P01-0502,P01,1 Bedroom,586,535,true
+P01-0503,P01,1 Bedroom,595,535,true
+P01-0504,P01,1 Bedroom,568,535,true
+P01-0505,P01,1 Bedroom,626,535,true
+P01-0506,P01,1 Bedroom,636,535,true
+P01-0507,P01,1 Bedroom,627,535,true
+P01-0508,P01,1 Bedroom,571,535,true
+P01-0509,P01,1 Bedroom,633,535,true
+P01-0510,P01,1 Bedroom,565,535,true
+P01-0511,P01,1 Bedroom,620,535,true
+P01-0512,P01,1 Bedroom,590,535,true
+P01-0601,P01,1 Bedroom,643,535,true
+P01-0602,P01,1 Bedroom,648,535,true
+P01-0603,P01,1 Bedroom,651,535,true
+P01-0604,P01,1 Bedroom,639,535,true
+P01-0605,P01,1 Bedroom,570,535,true
+P01-0606,P01,1 Bedroom,629,535,true
+P01-0607,P01,1 Bedroom,645,535,true
+P01-0608,P01,1 Bedroom,591,535,true
+P01-0609,P01,1 Bedroom,665,535,true
+P01-0610,P01,1 Bedroom,581,535,true
+P01-0611,P01,1 Bedroom,622,535,true
+P01-0612,P01,1 Bedroom,631,535,true
+P01-0701,P01,1 Bedroom,670,535,true
+P01-0702,P01,1 Bedroom,566,535,true
+P01-0703,P01,1 Bedroom,646,535,true
+P01-0704,P01,1 Bedroom,665,535,true
+P01-0705,P01,1 Bedroom,577,535,true
+P01-0706,P01,1 Bedroom,626,535,true
+P01-0707,P01,1 Bedroom,564,535,true
+P01-0708,P01,1 Bedroom,609,535,true
+P01-0709,P01,1 Bedroom,677,535,true
+P01-0710,P01,1 Bedroom,616,535,true
+P01-0711,P01,1 Bedroom,591,535,true
+P01-0712,P01,1 Bedroom,641,535,true
+P01-0801,P01,1 Bedroom,585,535,true
+P01-0802,P01,1 Bedroom,656,535,true
+P01-0803,P01,1 Bedroom,666,535,true
+P01-0804,P01,1 Bedroom,635,535,true
+P01-0805,P01,1 Bedroom,613,535,true
+P01-0806,P01,1 Bedroom,600,535,true
+P01-0807,P01,1 Bedroom,571,535,true
+P01-0808,P01,1 Bedroom,610,535,true
+P01-0809,P01,1 Bedroom,599,535,true
+P01-0810,P01,1 Bedroom,632,535,true
+P01-0811,P01,1 Bedroom,600,535,true
+P01-0812,P01,1 Bedroom,676,535,true
+P01-0901,P01,1 Bedroom,603,535,true
+P01-0902,P01,1 Bedroom,645,535,true
+P01-0903,P01,1 Bedroom,652,535,true
+P01-0904,P01,1 Bedroom,579,535,true
+P01-0905,P01,1 Bedroom,677,535,true
+P01-0906,P01,1 Bedroom,596,535,true
+P01-0907,P01,1 Bedroom,630,535,true
+P01-0908,P01,1 Bedroom,558,535,true
+P01-0909,P01,1 Bedroom,629,535,true
+P01-0910,P01,1 Bedroom,652,535,true
+P01-0911,P01,1 Bedroom,662,535,true
+P01-0912,P01,1 Bedroom,674,535,true
+P01-1001,P01,1 Bedroom,579,535,true
+P01-1002,P01,1 Bedroom,681,535,true
+P01-1003,P01,1 Bedroom,601,535,true
+P01-1004,P01,1 Bedroom,592,535,true
+P01-1005,P01,1 Bedroom,589,535,true
+P01-1006,P01,1 Bedroom,593,535,true
+P01-1007,P01,1 Bedroom,627,535,true
+P01-1008,P01,1 Bedroom,619,535,true
+P01-1009,P01,1 Bedroom,680,535,true
+P01-1010,P01,1 Bedroom,636,535,true
+P01-1011,P01,1 Bedroom,565,535,true
+P01-1012,P01,1 Bedroom,615,535,true
+P01-1101,P01,1 Bedroom,562,535,true
+P01-1102,P01,1 Bedroom,613,535,true
+P01-1103,P01,2 Bedroom,925,535,true
+P01-1104,P01,2 Bedroom,886,535,true
+P01-1105,P01,2 Bedroom,888,535,true
+P01-1106,P01,2 Bedroom,860,535,true
+P01-1107,P01,2 Bedroom,839,535,true
+P01-1108,P01,2 Bedroom,879,535,true
+P01-1109,P01,2 Bedroom,925,535,true
+P01-1110,P01,2 Bedroom,853,535,true
+P01-1111,P01,2 Bedroom,912,535,true
+P01-1112,P01,2 Bedroom,909,535,true
+P01-1201,P01,2 Bedroom,813,535,true
+P01-1202,P01,2 Bedroom,806,535,true
+P01-1203,P01,2 Bedroom,885,535,true
+P01-1204,P01,2 Bedroom,875,535,true
+P01-1205,P01,2 Bedroom,861,535,true
+P01-1206,P01,2 Bedroom,847,535,true
+P01-1207,P01,2 Bedroom,925,535,true
+P01-1208,P01,2 Bedroom,933,535,true
+P01-1209,P01,2 Bedroom,859,535,true
+P01-1210,P01,2 Bedroom,864,535,true
+P01-1211,P01,2 Bedroom,901,535,true
+P01-1212,P01,2 Bedroom,870,535,true
+P01-1301,P01,2 Bedroom,842,535,true
+P01-1302,P01,2 Bedroom,815,535,true
+P01-1303,P01,2 Bedroom,848,535,true
+P01-1304,P01,2 Bedroom,777,535,true
+P01-1305,P01,2 Bedroom,795,535,true
+P01-1306,P01,2 Bedroom,857,535,true
+P01-1307,P01,2 Bedroom,778,535,true
+P01-1308,P01,2 Bedroom,776,535,true
+P01-1309,P01,2 Bedroom,838,535,true
+P01-1310,P01,2 Bedroom,799,535,true
+P01-1311,P01,2 Bedroom,857,535,true
+P01-1312,P01,2 Bedroom,838,535,true
+P01-1401,P01,2 Bedroom,853,535,true
+P01-1402,P01,2 Bedroom,912,535,true
+P01-1403,P01,2 Bedroom,921,535,true
+P01-1404,P01,2 Bedroom,883,535,true
+P01-1405,P01,2 Bedroom,928,535,true
+P01-1406,P01,2 Bedroom,850,535,true
+P01-1407,P01,2 Bedroom,913,535,true
+P01-1408,P01,2 Bedroom,933,535,true
+P01-1409,P01,2 Bedroom,930,535,true
+P01-1410,P01,2 Bedroom,930,535,true
+P01-1411,P01,2 Bedroom,808,535,true
+P01-1412,P01,2 Bedroom,782,535,true
+P01-1501,P01,2 Bedroom,836,535,true
+P01-1502,P01,2 Bedroom,803,535,true
+P01-1503,P01,2 Bedroom,819,535,true
+P01-1504,P01,2 Bedroom,907,535,true
+P01-1505,P01,2 Bedroom,769,535,true
+P01-1506,P01,2 Bedroom,834,535,true
+P01-1507,P01,2 Bedroom,787,535,true
+P01-1508,P01,2 Bedroom,799,535,true
+P01-1509,P01,2 Bedroom,920,535,true
+P01-1510,P01,2 Bedroom,827,535,true
+P01-1511,P01,2 Bedroom,776,535,true
+P01-1512,P01,2 Bedroom,909,535,true
+P01-1601,P01,2 Bedroom,806,535,true
+P01-1602,P01,2 Bedroom,932,535,true
+P01-1603,P01,2 Bedroom,921,535,true
+P01-1604,P01,2 Bedroom,787,535,true
+P01-1605,P01,2 Bedroom,913,535,true
+P01-1606,P01,2 Bedroom,798,535,true
+P01-1607,P01,2 Bedroom,923,535,true
+P01-1608,P01,2 Bedroom,814,535,true
+P01-1609,P01,2 Bedroom,899,535,true
+P01-1610,P01,2 Bedroom,777,535,true
+P01-1611,P01,2 Bedroom,779,535,true
+P01-1612,P01,2 Bedroom,857,535,true
+P01-1701,P01,2 Bedroom,832,535,true
+P01-1702,P01,2 Bedroom,840,535,true
+P01-1703,P01,2 Bedroom,786,535,true
+P01-1704,P01,2 Bedroom,832,535,true
+P01-1705,P01,2 Bedroom,779,535,true
+P01-1706,P01,2 Bedroom,866,535,true
+P01-1707,P01,2 Bedroom,849,535,true
+P01-1708,P01,2 Bedroom,778,535,true
+P01-1709,P01,2 Bedroom,925,535,true
+P01-1710,P01,2 Bedroom,815,535,true
+P01-1711,P01,2 Bedroom,776,535,true
+P01-1712,P01,2 Bedroom,823,535,true
+P01-1801,P01,3 Bedroom,1103,535,true
+P01-1802,P01,3 Bedroom,1013,535,true
+P01-1803,P01,3 Bedroom,985,535,true
+P01-1804,P01,3 Bedroom,1075,535,true
+P01-1805,P01,3 Bedroom,1029,535,true
+P01-1806,P01,3 Bedroom,1002,535,true
+P01-1807,P01,3 Bedroom,1074,535,true
+P01-1808,P01,3 Bedroom,961,535,true
+P02-0101,P02,Bachelor,460,535,true
+P02-0102,P02,Bachelor,414,535,true
+P02-0103,P02,Bachelor,443,535,true
+P02-0104,P02,Bachelor,382,535,true
+P02-0105,P02,Bachelor,404,535,true
+P02-0106,P02,Bachelor,392,535,true
+P02-0107,P02,Bachelor,450,535,true
+P02-0108,P02,Bachelor,395,535,true
+P02-0109,P02,Bachelor,416,535,true
+P02-0110,P02,Bachelor,420,535,true
+P02-0111,P02,Bachelor,395,535,true
+P02-0112,P02,Bachelor,460,535,true
+P02-0201,P02,1 Bedroom,568,535,true
+P02-0202,P02,1 Bedroom,581,535,true
+P02-0203,P02,1 Bedroom,643,535,true
+P02-0204,P02,1 Bedroom,625,535,true
+P02-0205,P02,1 Bedroom,566,535,true
+P02-0206,P02,1 Bedroom,592,535,true
+P02-0207,P02,1 Bedroom,614,535,true
+P02-0208,P02,1 Bedroom,628,535,true
+P02-0209,P02,1 Bedroom,583,535,true
+P02-0210,P02,1 Bedroom,612,535,true
+P02-0211,P02,1 Bedroom,649,535,true
+P02-0212,P02,1 Bedroom,577,535,true
+P02-0301,P02,1 Bedroom,558,535,true
+P02-0302,P02,1 Bedroom,571,535,true
+P02-0303,P02,1 Bedroom,598,535,true
+P02-0304,P02,1 Bedroom,658,535,true
+P02-0305,P02,1 Bedroom,615,535,true
+P02-0306,P02,1 Bedroom,581,535,true
+P02-0307,P02,1 Bedroom,640,535,true
+P02-0308,P02,1 Bedroom,606,535,true
+P02-0309,P02,1 Bedroom,662,535,true
+P02-0310,P02,1 Bedroom,670,535,true
+P02-0311,P02,1 Bedroom,579,535,true
+P02-0312,P02,1 Bedroom,660,535,true
+P02-0401,P02,1 Bedroom,619,535,true
+P02-0402,P02,1 Bedroom,566,535,true
+P02-0403,P02,1 Bedroom,679,535,true
+P02-0404,P02,1 Bedroom,653,535,true
+P02-0405,P02,1 Bedroom,620,535,true
+P02-0406,P02,1 Bedroom,589,535,true
+P02-0407,P02,1 Bedroom,658,535,true
+P02-0408,P02,1 Bedroom,567,535,true
+P02-0409,P02,1 Bedroom,609,535,true
+P02-0410,P02,1 Bedroom,629,535,true
+P02-0411,P02,1 Bedroom,579,535,true
+P02-0412,P02,1 Bedroom,631,535,true
+P02-0501,P02,1 Bedroom,595,535,true
+P02-0502,P02,1 Bedroom,645,535,true
+P02-0503,P02,1 Bedroom,594,535,true
+P02-0504,P02,1 Bedroom,622,535,true
+P02-0505,P02,1 Bedroom,583,535,true
+P02-0506,P02,1 Bedroom,670,535,true
+P02-0507,P02,1 Bedroom,590,535,true
+P02-0508,P02,1 Bedroom,604,535,true
+P02-0509,P02,1 Bedroom,633,535,true
+P02-0510,P02,1 Bedroom,564,535,true
+P02-0511,P02,2 Bedroom,869,535,true
+P02-0512,P02,2 Bedroom,883,535,true
+P02-0601,P02,2 Bedroom,872,535,true
+P02-0602,P02,2 Bedroom,897,535,true
+P02-0603,P02,2 Bedroom,786,535,true
+P02-0604,P02,2 Bedroom,865,535,true
+P02-0605,P02,2 Bedroom,862,535,true
+P02-0606,P02,2 Bedroom,882,535,true
+P02-0607,P02,2 Bedroom,828,535,true
+P02-0608,P02,2 Bedroom,913,535,true
+P02-0609,P02,2 Bedroom,854,535,true
+P02-0610,P02,2 Bedroom,858,535,true
+P02-0611,P02,2 Bedroom,838,535,true
+P02-0612,P02,2 Bedroom,792,535,true
+P02-0701,P02,2 Bedroom,925,535,true
+P02-0702,P02,2 Bedroom,911,535,true
+P02-0703,P02,2 Bedroom,868,535,true
+P02-0704,P02,2 Bedroom,769,535,true
+P02-0705,P02,2 Bedroom,876,535,true
+P02-0706,P02,2 Bedroom,790,535,true
+P02-0707,P02,2 Bedroom,914,535,true
+P02-0708,P02,2 Bedroom,774,535,true
+P02-0709,P02,2 Bedroom,767,535,true
+P02-0710,P02,2 Bedroom,777,535,true
+P02-0711,P02,2 Bedroom,845,535,true
+P02-0712,P02,2 Bedroom,932,535,true
+P02-0801,P02,2 Bedroom,814,535,true
+P02-0802,P02,2 Bedroom,893,535,true
+P02-0803,P02,2 Bedroom,934,535,true
+P02-0804,P02,2 Bedroom,776,535,true
+P02-0805,P02,2 Bedroom,882,535,true
+P02-0806,P02,2 Bedroom,834,535,true
+P02-0807,P02,2 Bedroom,782,535,true
+P02-0808,P02,2 Bedroom,917,535,true
+P02-0809,P02,2 Bedroom,893,535,true
+P02-0810,P02,2 Bedroom,871,535,true
+P02-0811,P02,3 Bedroom,1104,535,true
+P02-0812,P02,3 Bedroom,1059,535,true
+P03-0101,P03,Bachelor,428,535,true
+P03-0102,P03,Bachelor,395,535,true
+P03-0103,P03,Bachelor,387,535,true
+P03-0104,P03,Bachelor,427,535,true
+P03-0105,P03,Bachelor,392,535,true
+P03-0106,P03,Bachelor,391,535,true
+P03-0107,P03,Bachelor,385,535,true
+P03-0108,P03,Bachelor,381,535,true
+P03-0109,P03,Bachelor,438,535,true
+P03-0110,P03,Bachelor,407,535,true
+P03-0111,P03,Bachelor,432,535,true
+P03-0112,P03,Bachelor,398,535,true
+P03-0201,P03,Bachelor,401,535,true
+P03-0202,P03,Bachelor,404,535,true
+P03-0203,P03,Bachelor,448,535,true
+P03-0204,P03,Bachelor,401,535,true
+P03-0205,P03,Bachelor,441,535,true
+P03-0206,P03,Bachelor,409,535,true
+P03-0207,P03,Bachelor,416,535,true
+P03-0208,P03,Bachelor,446,535,true
+P03-0209,P03,Bachelor,436,535,true
+P03-0210,P03,1 Bedroom,577,535,true
+P03-0211,P03,1 Bedroom,588,535,true
+P03-0212,P03,1 Bedroom,616,535,true
+P03-0301,P03,1 Bedroom,593,535,true
+P03-0302,P03,1 Bedroom,664,535,true
+P03-0303,P03,1 Bedroom,558,535,true
+P03-0304,P03,1 Bedroom,564,535,true
+P03-0305,P03,1 Bedroom,558,535,true
+P03-0306,P03,1 Bedroom,603,535,true
+P03-0307,P03,1 Bedroom,643,535,true
+P03-0308,P03,1 Bedroom,622,535,true
+P03-0309,P03,1 Bedroom,578,535,true
+P03-0310,P03,1 Bedroom,596,535,true
+P03-0311,P03,1 Bedroom,640,535,true
+P03-0312,P03,1 Bedroom,586,535,true
+P03-0401,P03,1 Bedroom,561,535,true
+P03-0402,P03,1 Bedroom,621,535,true
+P03-0403,P03,1 Bedroom,646,535,true
+P03-0404,P03,1 Bedroom,651,535,true
+P03-0405,P03,1 Bedroom,612,535,true
+P03-0406,P03,1 Bedroom,600,535,true
+P03-0407,P03,1 Bedroom,559,535,true
+P03-0408,P03,1 Bedroom,609,535,true
+P03-0409,P03,1 Bedroom,569,535,true
+P03-0410,P03,1 Bedroom,611,535,true
+P03-0411,P03,1 Bedroom,607,535,true
+P03-0412,P03,1 Bedroom,615,535,true
+P03-0501,P03,1 Bedroom,644,535,true
+P03-0502,P03,1 Bedroom,637,535,true
+P03-0503,P03,1 Bedroom,678,535,true
+P03-0504,P03,1 Bedroom,582,535,true
+P03-0505,P03,1 Bedroom,608,535,true
+P03-0506,P03,1 Bedroom,626,535,true
+P03-0507,P03,1 Bedroom,622,535,true
+P03-0508,P03,1 Bedroom,650,535,true
+P03-0509,P03,1 Bedroom,633,535,true
+P03-0510,P03,1 Bedroom,607,535,true
+P03-0511,P03,1 Bedroom,571,535,true
+P03-0512,P03,1 Bedroom,572,535,true
+P03-0601,P03,1 Bedroom,677,535,true
+P03-0602,P03,1 Bedroom,643,535,true
+P03-0603,P03,1 Bedroom,659,535,true
+P03-0604,P03,1 Bedroom,572,535,true
+P03-0605,P03,1 Bedroom,560,535,true
+P03-0606,P03,1 Bedroom,672,535,true
+P03-0607,P03,1 Bedroom,643,535,true
+P03-0608,P03,1 Bedroom,620,535,true
+P03-0609,P03,1 Bedroom,561,535,true
+P03-0610,P03,1 Bedroom,590,535,true
+P03-0611,P03,1 Bedroom,616,535,true
+P03-0612,P03,1 Bedroom,620,535,true
+P03-0701,P03,1 Bedroom,679,535,true
+P03-0702,P03,1 Bedroom,588,535,true
+P03-0703,P03,1 Bedroom,598,535,true
+P03-0704,P03,1 Bedroom,581,535,true
+P03-0705,P03,1 Bedroom,652,535,true
+P03-0706,P03,1 Bedroom,637,535,true
+P03-0707,P03,1 Bedroom,675,535,true
+P03-0708,P03,1 Bedroom,647,535,true
+P03-0709,P03,1 Bedroom,673,535,true
+P03-0710,P03,1 Bedroom,624,535,true
+P03-0711,P03,1 Bedroom,593,535,true
+P03-0712,P03,1 Bedroom,569,535,true
+P03-0801,P03,1 Bedroom,665,535,true
+P03-0802,P03,1 Bedroom,594,535,true
+P03-0803,P03,1 Bedroom,634,535,true
+P03-0804,P03,1 Bedroom,614,535,true
+P03-0805,P03,1 Bedroom,611,535,true
+P03-0806,P03,1 Bedroom,578,535,true
+P03-0807,P03,1 Bedroom,595,535,true
+P03-0808,P03,1 Bedroom,649,535,true
+P03-0809,P03,1 Bedroom,653,535,true
+P03-0810,P03,1 Bedroom,612,535,true
+P03-0811,P03,1 Bedroom,669,535,true
+P03-0812,P03,1 Bedroom,644,535,true
+P03-0901,P03,1 Bedroom,622,535,true
+P03-0902,P03,1 Bedroom,568,535,true
+P03-0903,P03,2 Bedroom,807,535,true
+P03-0904,P03,2 Bedroom,805,535,true
+P03-0905,P03,2 Bedroom,880,535,true
+P03-0906,P03,2 Bedroom,788,535,true
+P03-0907,P03,2 Bedroom,805,535,true
+P03-0908,P03,2 Bedroom,817,535,true
+P03-0909,P03,2 Bedroom,787,535,true
+P03-0910,P03,2 Bedroom,877,535,true
+P03-0911,P03,2 Bedroom,770,535,true
+P03-0912,P03,2 Bedroom,767,535,true
+P03-1001,P03,2 Bedroom,842,535,true
+P03-1002,P03,2 Bedroom,784,535,true
+P03-1003,P03,2 Bedroom,824,535,true
+P03-1004,P03,2 Bedroom,886,535,true
+P03-1005,P03,2 Bedroom,849,535,true
+P03-1006,P03,2 Bedroom,815,535,true
+P03-1007,P03,2 Bedroom,914,535,true
+P03-1008,P03,2 Bedroom,896,535,true
+P03-1009,P03,2 Bedroom,913,535,true
+P03-1010,P03,2 Bedroom,927,535,true
+P03-1011,P03,2 Bedroom,771,535,true
+P03-1012,P03,2 Bedroom,820,535,true
+P03-1101,P03,2 Bedroom,821,535,true
+P03-1102,P03,2 Bedroom,831,535,true
+P03-1103,P03,2 Bedroom,843,535,true
+P03-1104,P03,2 Bedroom,845,535,true
+P03-1105,P03,2 Bedroom,932,535,true
+P03-1106,P03,2 Bedroom,892,535,true
+P03-1107,P03,2 Bedroom,785,535,true
+P03-1108,P03,2 Bedroom,816,535,true
+P03-1109,P03,2 Bedroom,917,535,true
+P03-1110,P03,2 Bedroom,897,535,true
+P03-1111,P03,2 Bedroom,766,535,true
+P03-1112,P03,2 Bedroom,933,535,true
+P03-1201,P03,2 Bedroom,839,535,true
+P03-1202,P03,3 Bedroom,1150,535,true
+P03-1203,P03,3 Bedroom,1141,535,true
+P03-1204,P03,3 Bedroom,1095,535,true
+P03-1205,P03,3 Bedroom,1131,535,true
+P03-1206,P03,3 Bedroom,1019,535,true
+P03-1207,P03,3 Bedroom,1121,535,true
+P03-1208,P03,3 Bedroom,977,535,true
+P04-0101,P04,Bachelor,427,535,false
+P04-0102,P04,Bachelor,384,535,false
+P04-0103,P04,Bachelor,380,535,false
+P04-0104,P04,Bachelor,391,535,false
+P04-0105,P04,Bachelor,407,535,false
+P04-0106,P04,Bachelor,406,535,false
+P04-0107,P04,Bachelor,417,535,false
+P04-0108,P04,Bachelor,416,535,false
+P04-0109,P04,Bachelor,408,535,false
+P04-0110,P04,Bachelor,417,535,false
+P04-0111,P04,Bachelor,422,535,false
+P04-0112,P04,Bachelor,457,535,false
+P04-0201,P04,Bachelor,409,535,false
+P04-0202,P04,Bachelor,457,535,false
+P04-0203,P04,Bachelor,432,535,false
+P04-0204,P04,Bachelor,423,535,false
+P04-0205,P04,Bachelor,398,535,false
+P04-0206,P04,Bachelor,446,535,false
+P04-0207,P04,Bachelor,438,535,false
+P04-0208,P04,Bachelor,434,535,false
+P04-0209,P04,Bachelor,451,535,false
+P04-0210,P04,Bachelor,390,535,false
+P04-0211,P04,Bachelor,429,535,false
+P04-0212,P04,Bachelor,444,535,false
+P04-0301,P04,Bachelor,422,535,false
+P04-0302,P04,Bachelor,406,535,false
+P04-0303,P04,Bachelor,423,535,false
+P04-0304,P04,Bachelor,460,535,false
+P04-0305,P04,Bachelor,456,535,false
+P04-0306,P04,Bachelor,421,535,false
+P04-0307,P04,Bachelor,393,535,false
+P04-0308,P04,Bachelor,418,535,false
+P04-0309,P04,Bachelor,449,535,false
+P04-0310,P04,Bachelor,426,535,false
+P04-0311,P04,Bachelor,461,535,false
+P04-0312,P04,Bachelor,400,535,false
+P04-0401,P04,Bachelor,391,535,false
+P04-0402,P04,Bachelor,400,535,false
+P04-0403,P04,Bachelor,411,535,false
+P04-0404,P04,Bachelor,388,535,false
+P04-0405,P04,Bachelor,400,535,false
+P04-0406,P04,1 Bedroom,633,535,false
+P04-0407,P04,1 Bedroom,563,535,false
+P04-0408,P04,1 Bedroom,679,535,false
+P04-0409,P04,1 Bedroom,567,535,false
+P04-0410,P04,1 Bedroom,590,535,false
+P04-0411,P04,1 Bedroom,583,535,false
+P04-0412,P04,1 Bedroom,635,535,false
+P04-0501,P04,1 Bedroom,629,535,false
+P04-0502,P04,1 Bedroom,620,535,false
+P04-0503,P04,1 Bedroom,636,535,false
+P04-0504,P04,1 Bedroom,586,535,false
+P04-0505,P04,1 Bedroom,582,535,false
+P04-0506,P04,1 Bedroom,648,535,false
+P04-0507,P04,1 Bedroom,589,535,false
+P04-0508,P04,1 Bedroom,571,535,false
+P04-0509,P04,1 Bedroom,672,535,false
+P04-0510,P04,1 Bedroom,575,535,false
+P04-0511,P04,1 Bedroom,593,535,false
+P04-0512,P04,1 Bedroom,623,535,false
+P04-0601,P04,1 Bedroom,622,535,false
+P04-0602,P04,1 Bedroom,616,535,false
+P04-0603,P04,1 Bedroom,633,535,false
+P04-0604,P04,1 Bedroom,592,535,false
+P04-0605,P04,1 Bedroom,677,535,false
+P04-0606,P04,1 Bedroom,668,535,false
+P04-0607,P04,1 Bedroom,560,535,false
+P04-0608,P04,1 Bedroom,584,535,false
+P04-0609,P04,1 Bedroom,613,535,false
+P04-0610,P04,1 Bedroom,607,535,false
+P04-0611,P04,1 Bedroom,671,535,false
+P04-0612,P04,1 Bedroom,642,535,false
+P04-0701,P04,1 Bedroom,658,535,false
+P04-0702,P04,1 Bedroom,642,535,false
+P04-0703,P04,1 Bedroom,560,535,false
+P04-0704,P04,1 Bedroom,621,535,false
+P04-0705,P04,1 Bedroom,655,535,false
+P04-0706,P04,1 Bedroom,644,535,false
+P04-0707,P04,1 Bedroom,573,535,false
+P04-0708,P04,1 Bedroom,611,535,false
+P04-0709,P04,1 Bedroom,559,535,false
+P04-0710,P04,1 Bedroom,659,535,false
+P04-0711,P04,1 Bedroom,675,535,false
+P04-0712,P04,1 Bedroom,681,535,false
+P04-0801,P04,1 Bedroom,657,535,false
+P04-0802,P04,1 Bedroom,624,535,false
+P04-0803,P04,1 Bedroom,599,535,false
+P04-0804,P04,1 Bedroom,627,535,false
+P04-0805,P04,1 Bedroom,638,535,false
+P04-0806,P04,1 Bedroom,565,535,false
+P04-0807,P04,1 Bedroom,674,535,false
+P04-0808,P04,1 Bedroom,655,535,false
+P04-0809,P04,1 Bedroom,616,535,false
+P04-0810,P04,1 Bedroom,675,535,false
+P04-0811,P04,1 Bedroom,590,535,false
+P04-0812,P04,1 Bedroom,667,535,false
+P04-0901,P04,1 Bedroom,640,535,false
+P04-0902,P04,1 Bedroom,672,535,false
+P04-0903,P04,1 Bedroom,638,535,false
+P04-0904,P04,1 Bedroom,632,535,false
+P04-0905,P04,1 Bedroom,564,535,false
+P04-0906,P04,1 Bedroom,573,535,false
+P04-0907,P04,1 Bedroom,560,535,false
+P04-0908,P04,1 Bedroom,674,535,false
+P04-0909,P04,1 Bedroom,631,535,false
+P04-0910,P04,1 Bedroom,669,535,false
+P04-0911,P04,1 Bedroom,678,535,false
+P04-0912,P04,1 Bedroom,679,535,false
+P04-1001,P04,1 Bedroom,640,535,false
+P04-1002,P04,1 Bedroom,670,535,false
+P04-1003,P04,1 Bedroom,645,535,false
+P04-1004,P04,1 Bedroom,618,535,false
+P04-1005,P04,1 Bedroom,643,535,false
+P04-1006,P04,1 Bedroom,656,535,false
+P04-1007,P04,1 Bedroom,621,535,false
+P04-1008,P04,1 Bedroom,597,535,false
+P04-1009,P04,1 Bedroom,591,535,false
+P04-1010,P04,1 Bedroom,649,535,false
+P04-1011,P04,1 Bedroom,657,535,false
+P04-1012,P04,1 Bedroom,658,535,false
+P04-1101,P04,1 Bedroom,628,535,false
+P04-1102,P04,1 Bedroom,664,535,false
+P04-1103,P04,1 Bedroom,573,535,false
+P04-1104,P04,1 Bedroom,664,535,false
+P04-1105,P04,1 Bedroom,627,535,false
+P04-1106,P04,1 Bedroom,668,535,false
+P04-1107,P04,1 Bedroom,623,535,false
+P04-1108,P04,1 Bedroom,634,535,false
+P04-1109,P04,2 Bedroom,933,535,false
+P04-1110,P04,2 Bedroom,933,535,false
+P04-1111,P04,2 Bedroom,781,535,false
+P04-1112,P04,2 Bedroom,800,535,false
+P04-1201,P04,2 Bedroom,896,535,false
+P04-1202,P04,2 Bedroom,903,535,false
+P04-1203,P04,2 Bedroom,932,535,false
+P04-1204,P04,2 Bedroom,803,535,false
+P04-1205,P04,2 Bedroom,857,535,false
+P04-1206,P04,2 Bedroom,806,535,false
+P04-1207,P04,2 Bedroom,834,535,false
+P04-1208,P04,2 Bedroom,810,535,false
+P04-1209,P04,2 Bedroom,911,535,false
+P04-1210,P04,2 Bedroom,913,535,false
+P04-1211,P04,2 Bedroom,797,535,false
+P04-1212,P04,2 Bedroom,843,535,false
+P04-1301,P04,2 Bedroom,830,535,false
+P04-1302,P04,2 Bedroom,784,535,false
+P04-1303,P04,2 Bedroom,827,535,false
+P04-1304,P04,2 Bedroom,916,535,false
+P04-1305,P04,2 Bedroom,927,535,false
+P04-1306,P04,2 Bedroom,850,535,false
+P04-1307,P04,2 Bedroom,797,535,false
+P04-1308,P04,2 Bedroom,858,535,false
+P04-1309,P04,2 Bedroom,868,535,false
+P04-1310,P04,2 Bedroom,843,535,false
+P04-1311,P04,2 Bedroom,799,535,false
+P04-1312,P04,2 Bedroom,812,535,false
+P04-1401,P04,2 Bedroom,801,535,false
+P04-1402,P04,2 Bedroom,816,535,false
+P04-1403,P04,2 Bedroom,830,535,false
+P04-1404,P04,2 Bedroom,840,535,false
+P04-1405,P04,2 Bedroom,807,535,false
+P04-1406,P04,2 Bedroom,774,535,false
+P04-1407,P04,2 Bedroom,810,535,false
+P04-1408,P04,2 Bedroom,838,535,false
+P04-1409,P04,2 Bedroom,864,535,false
+P04-1410,P04,2 Bedroom,845,535,false
+P04-1411,P04,2 Bedroom,788,535,false
+P04-1412,P04,2 Bedroom,772,535,false
+P04-1501,P04,2 Bedroom,830,535,false
+P04-1502,P04,2 Bedroom,787,535,false
+P04-1503,P04,2 Bedroom,849,535,false
+P04-1504,P04,2 Bedroom,847,535,false
+P04-1505,P04,2 Bedroom,899,535,false
+P04-1506,P04,3 Bedroom,1024,535,false
+P04-1507,P04,3 Bedroom,1128,535,false
+P04-1508,P04,3 Bedroom,1151,535,false
+P04-1509,P04,3 Bedroom,1077,535,false
+P04-1510,P04,3 Bedroom,1130,535,false
+P04-1511,P04,3 Bedroom,1153,535,false
+P04-1512,P04,3 Bedroom,1096,535,false
+P05-0101,P05,Bachelor,385,535,true
+P05-0102,P05,Bachelor,390,535,true
+P05-0103,P05,Bachelor,393,535,true
+P05-0104,P05,Bachelor,440,535,true
+P05-0105,P05,Bachelor,444,535,true
+P05-0106,P05,Bachelor,422,535,true
+P05-0107,P05,Bachelor,391,535,true
+P05-0108,P05,Bachelor,400,535,true
+P05-0109,P05,1 Bedroom,615,535,true
+P05-0110,P05,1 Bedroom,573,535,true
+P05-0111,P05,1 Bedroom,625,535,true
+P05-0112,P05,1 Bedroom,621,535,true
+P05-0201,P05,1 Bedroom,627,535,true
+P05-0202,P05,1 Bedroom,621,535,true
+P05-0203,P05,1 Bedroom,575,535,true
+P05-0204,P05,1 Bedroom,644,535,true
+P05-0205,P05,1 Bedroom,645,535,true
+P05-0206,P05,1 Bedroom,571,535,true
+P05-0207,P05,1 Bedroom,573,535,true
+P05-0208,P05,1 Bedroom,570,535,true
+P05-0209,P05,1 Bedroom,581,535,true
+P05-0210,P05,1 Bedroom,619,535,true
+P05-0211,P05,1 Bedroom,587,535,true
+P05-0212,P05,1 Bedroom,582,535,true
+P05-0301,P05,1 Bedroom,663,535,true
+P05-0302,P05,1 Bedroom,635,535,true
+P05-0303,P05,1 Bedroom,610,535,true
+P05-0304,P05,1 Bedroom,654,535,true
+P05-0305,P05,1 Bedroom,577,535,true
+P05-0306,P05,1 Bedroom,628,535,true
+P05-0307,P05,1 Bedroom,600,535,true
+P05-0308,P05,1 Bedroom,679,535,true
+P05-0309,P05,1 Bedroom,643,535,true
+P05-0310,P05,1 Bedroom,602,535,true
+P05-0311,P05,1 Bedroom,625,535,true
+P05-0312,P05,1 Bedroom,671,535,true
+P05-0401,P05,1 Bedroom,563,535,true
+P05-0402,P05,1 Bedroom,664,535,true
+P05-0403,P05,1 Bedroom,668,535,true
+P05-0404,P05,1 Bedroom,603,535,true
+P05-0405,P05,1 Bedroom,644,535,true
+P05-0406,P05,1 Bedroom,560,535,true
+P05-0407,P05,1 Bedroom,641,535,true
+P05-0408,P05,1 Bedroom,615,535,true
+P05-0409,P05,1 Bedroom,585,535,true
+P05-0410,P05,1 Bedroom,606,535,true
+P05-0411,P05,1 Bedroom,680,535,true
+P05-0412,P05,1 Bedroom,638,535,true
+P05-0501,P05,1 Bedroom,586,535,true
+P05-0502,P05,1 Bedroom,577,535,true
+P05-0503,P05,1 Bedroom,653,535,true
+P05-0504,P05,1 Bedroom,623,535,true
+P05-0505,P05,1 Bedroom,584,535,true
+P05-0506,P05,1 Bedroom,669,535,true
+P05-0507,P05,1 Bedroom,621,535,true
+P05-0508,P05,1 Bedroom,632,535,true
+P05-0509,P05,1 Bedroom,576,535,true
+P05-0510,P05,1 Bedroom,644,535,true
+P05-0511,P05,1 Bedroom,677,535,true
+P05-0512,P05,1 Bedroom,671,535,true
+P05-0601,P05,1 Bedroom,606,535,true
+P05-0602,P05,1 Bedroom,637,535,true
+P05-0603,P05,1 Bedroom,619,535,true
+P05-0604,P05,1 Bedroom,587,535,true
+P05-0605,P05,1 Bedroom,563,535,true
+P05-0606,P05,1 Bedroom,653,535,true
+P05-0607,P05,1 Bedroom,665,535,true
+P05-0608,P05,1 Bedroom,591,535,true
+P05-0609,P05,1 Bedroom,662,535,true
+P05-0610,P05,1 Bedroom,574,535,true
+P05-0611,P05,1 Bedroom,566,535,true
+P05-0612,P05,1 Bedroom,561,535,true
+P05-0701,P05,1 Bedroom,657,535,true
+P05-0702,P05,1 Bedroom,571,535,true
+P05-0703,P05,2 Bedroom,833,535,true
+P05-0704,P05,2 Bedroom,772,535,true
+P05-0705,P05,2 Bedroom,765,535,true
+P05-0706,P05,2 Bedroom,813,535,true
+P05-0707,P05,2 Bedroom,909,535,true
+P05-0708,P05,2 Bedroom,857,535,true
+P05-0709,P05,2 Bedroom,905,535,true
+P05-0710,P05,2 Bedroom,840,535,true
+P05-0711,P05,2 Bedroom,913,535,true
+P05-0712,P05,2 Bedroom,828,535,true
+P05-0801,P05,2 Bedroom,792,535,true
+P05-0802,P05,2 Bedroom,785,535,true
+P05-0803,P05,2 Bedroom,847,535,true
+P05-0804,P05,2 Bedroom,842,535,true
+P05-0805,P05,2 Bedroom,877,535,true
+P05-0806,P05,2 Bedroom,814,535,true
+P05-0807,P05,2 Bedroom,847,535,true
+P05-0808,P05,2 Bedroom,855,535,true
+P05-0809,P05,2 Bedroom,934,535,true
+P05-0810,P05,2 Bedroom,886,535,true
+P05-0811,P05,2 Bedroom,893,535,true
+P05-0812,P05,2 Bedroom,886,535,true
+P05-0901,P05,2 Bedroom,854,535,true
+P05-0902,P05,2 Bedroom,923,535,true
+P05-0903,P05,2 Bedroom,795,535,true
+P05-0904,P05,2 Bedroom,781,535,true
+P05-0905,P05,2 Bedroom,910,535,true
+P05-0906,P05,2 Bedroom,807,535,true
+P05-0907,P05,2 Bedroom,825,535,true
+P05-0908,P05,2 Bedroom,835,535,true
+P05-0909,P05,2 Bedroom,861,535,true
+P05-0910,P05,2 Bedroom,878,535,true
+P05-0911,P05,2 Bedroom,928,535,true
+P05-0912,P05,2 Bedroom,877,535,true
+P05-1001,P05,2 Bedroom,869,535,true
+P05-1002,P05,2 Bedroom,844,535,true
+P05-1003,P05,2 Bedroom,920,535,true
+P05-1004,P05,2 Bedroom,918,535,true
+P05-1005,P05,2 Bedroom,799,535,true
+P05-1006,P05,2 Bedroom,863,535,true
+P05-1007,P05,2 Bedroom,885,535,true
+P05-1008,P05,2 Bedroom,819,535,true
+P05-1009,P05,2 Bedroom,924,535,true
+P05-1010,P05,2 Bedroom,791,535,true
+P05-1011,P05,2 Bedroom,786,535,true
+P05-1012,P05,2 Bedroom,847,535,true
+P05-1101,P05,2 Bedroom,916,535,true
+P05-1102,P05,2 Bedroom,923,535,true
+P05-1103,P05,2 Bedroom,890,535,true
+P05-1104,P05,2 Bedroom,927,535,true
+P05-1105,P05,2 Bedroom,856,535,true
+P05-1106,P05,2 Bedroom,766,535,true
+P05-1107,P05,2 Bedroom,839,535,true
+P05-1108,P05,2 Bedroom,775,535,true
+P05-1109,P05,2 Bedroom,833,535,true
+P05-1110,P05,2 Bedroom,851,535,true
+P05-1111,P05,2 Bedroom,831,535,true
+P05-1112,P05,2 Bedroom,830,535,true
+P05-1201,P05,2 Bedroom,927,535,true
+P05-1202,P05,2 Bedroom,781,535,true
+P05-1203,P05,2 Bedroom,811,535,true
+P05-1204,P05,2 Bedroom,814,535,true
+P05-1205,P05,2 Bedroom,841,535,true
+P05-1206,P05,3 Bedroom,1014,535,true
+P05-1207,P05,3 Bedroom,1086,535,true
+P05-1208,P05,3 Bedroom,1070,535,true
+P05-1209,P05,3 Bedroom,948,535,true
+P05-1210,P05,3 Bedroom,988,535,true
+P05-1211,P05,3 Bedroom,1141,535,true
+P05-1212,P05,3 Bedroom,983,535,true
+P05-1301,P05,3 Bedroom,1071,535,true
+P05-1302,P05,3 Bedroom,1115,535,true
+P05-1303,P05,3 Bedroom,1094,535,true
+P05-1304,P05,3 Bedroom,1043,535,true
+P05-1305,P05,3 Bedroom,1119,535,true
+P05-1306,P05,3 Bedroom,1092,535,true
+P05-1307,P05,3 Bedroom,980,535,true
+P05-1308,P05,3 Bedroom,1079,535,true
+P05-1309,P05,3 Bedroom,982,535,true
+P05-1310,P05,3 Bedroom,1117,535,true
+P05-1311,P05,3 Bedroom,989,535,true
+P05-1312,P05,3 Bedroom,1113,535,true
+P05-1401,P05,3 Bedroom,1154,535,true
+P05-1402,P05,3 Bedroom,989,535,true
+P06-0101,P06,Bachelor,434,535,true
+P06-0102,P06,Bachelor,401,535,true
+P06-0103,P06,Bachelor,441,535,true
+P06-0104,P06,Bachelor,381,535,true
+P06-0105,P06,Bachelor,397,535,true
+P06-0106,P06,Bachelor,405,535,true
+P06-0107,P06,1 Bedroom,622,535,true
+P06-0108,P06,1 Bedroom,667,535,true
+P06-0109,P06,1 Bedroom,595,535,true
+P06-0110,P06,1 Bedroom,607,535,true
+P06-0111,P06,1 Bedroom,613,535,true
+P06-0112,P06,1 Bedroom,609,535,true
+P06-0201,P06,1 Bedroom,595,535,true
+P06-0202,P06,1 Bedroom,659,535,true
+P06-0203,P06,1 Bedroom,559,535,true
+P06-0204,P06,1 Bedroom,578,535,true
+P06-0205,P06,1 Bedroom,624,535,true
+P06-0206,P06,1 Bedroom,596,535,true
+P06-0207,P06,1 Bedroom,582,535,true
+P06-0208,P06,1 Bedroom,570,535,true
+P06-0209,P06,1 Bedroom,679,535,true
+P06-0210,P06,1 Bedroom,637,535,true
+P06-0211,P06,1 Bedroom,633,535,true
+P06-0212,P06,1 Bedroom,598,535,true
+P06-0301,P06,1 Bedroom,591,535,true
+P06-0302,P06,1 Bedroom,673,535,true
+P06-0303,P06,1 Bedroom,564,535,true
+P06-0304,P06,1 Bedroom,589,535,true
+P06-0305,P06,1 Bedroom,627,535,true
+P06-0306,P06,1 Bedroom,611,535,true
+P06-0307,P06,1 Bedroom,596,535,true
+P06-0308,P06,1 Bedroom,648,535,true
+P06-0309,P06,1 Bedroom,609,535,true
+P06-0310,P06,1 Bedroom,566,535,true
+P06-0311,P06,1 Bedroom,602,535,true
+P06-0312,P06,1 Bedroom,579,535,true
+P06-0401,P06,1 Bedroom,635,535,true
+P06-0402,P06,1 Bedroom,664,535,true
+P06-0403,P06,1 Bedroom,672,535,true
+P06-0404,P06,1 Bedroom,582,535,true
+P06-0405,P06,1 Bedroom,625,535,true
+P06-0406,P06,1 Bedroom,608,535,true
+P06-0407,P06,1 Bedroom,559,535,true
+P06-0408,P06,1 Bedroom,636,535,true
+P06-0409,P06,1 Bedroom,629,535,true
+P06-0410,P06,1 Bedroom,600,535,true
+P06-0411,P06,1 Bedroom,662,535,true
+P06-0412,P06,1 Bedroom,635,535,true
+P06-0501,P06,1 Bedroom,667,535,true
+P06-0502,P06,1 Bedroom,610,535,true
+P06-0503,P06,2 Bedroom,811,535,true
+P06-0504,P06,2 Bedroom,888,535,true
+P06-0505,P06,2 Bedroom,769,535,true
+P06-0506,P06,2 Bedroom,882,535,true
+P06-0507,P06,2 Bedroom,796,535,true
+P06-0508,P06,2 Bedroom,784,535,true
+P06-0509,P06,2 Bedroom,926,535,true
+P06-0510,P06,2 Bedroom,922,535,true
+P06-0511,P06,2 Bedroom,839,535,true
+P06-0512,P06,2 Bedroom,876,535,true
+P06-0601,P06,2 Bedroom,909,535,true
+P06-0602,P06,2 Bedroom,869,535,true
+P06-0603,P06,2 Bedroom,922,535,true
+P06-0604,P06,2 Bedroom,892,535,true
+P06-0605,P06,2 Bedroom,877,535,true
+P06-0606,P06,2 Bedroom,789,535,true
+P06-0607,P06,2 Bedroom,794,535,true
+P06-0608,P06,2 Bedroom,851,535,true
+P06-0609,P06,2 Bedroom,926,535,true
+P06-0610,P06,2 Bedroom,778,535,true
+P06-0611,P06,2 Bedroom,775,535,true
+P06-0612,P06,2 Bedroom,824,535,true
+P06-0701,P06,2 Bedroom,807,535,true
+P06-0702,P06,2 Bedroom,844,535,true
+P06-0703,P06,2 Bedroom,765,535,true
+P06-0704,P06,2 Bedroom,802,535,true
+P06-0705,P06,2 Bedroom,872,535,true
+P06-0706,P06,2 Bedroom,926,535,true
+P06-0707,P06,2 Bedroom,914,535,true
+P06-0708,P06,2 Bedroom,892,535,true
+P06-0709,P06,2 Bedroom,870,535,true
+P06-0710,P06,2 Bedroom,811,535,true
+P06-0711,P06,2 Bedroom,797,535,true
+P06-0712,P06,2 Bedroom,854,535,true
+P06-0801,P06,2 Bedroom,887,535,true
+P06-0802,P06,2 Bedroom,781,535,true
+P06-0803,P06,2 Bedroom,916,535,true
+P06-0804,P06,2 Bedroom,832,535,true
+P06-0805,P06,2 Bedroom,849,535,true
+P06-0806,P06,2 Bedroom,772,535,true
+P06-0807,P06,2 Bedroom,827,535,true
+P06-0808,P06,2 Bedroom,778,535,true
+P06-0809,P06,2 Bedroom,785,535,true
+P06-0810,P06,2 Bedroom,784,535,true
+P06-0811,P06,2 Bedroom,792,535,true
+P06-0812,P06,2 Bedroom,801,535,true
+P06-0901,P06,2 Bedroom,888,535,true
+P06-0902,P06,2 Bedroom,903,535,true
+P06-0903,P06,2 Bedroom,849,535,true
+P06-0904,P06,2 Bedroom,817,535,true
+P06-0905,P06,2 Bedroom,832,535,true
+P06-0906,P06,2 Bedroom,926,535,true
+P06-0907,P06,2 Bedroom,771,535,true
+P06-0908,P06,2 Bedroom,786,535,true
+P06-0909,P06,3 Bedroom,1088,535,true
+P06-0910,P06,3 Bedroom,1070,535,true
+P06-0911,P06,3 Bedroom,946,535,true
+P06-0912,P06,3 Bedroom,1121,535,true
+P06-1001,P06,3 Bedroom,1057,535,true
+P06-1002,P06,3 Bedroom,994,535,true
+P06-1003,P06,3 Bedroom,1122,535,true
+P06-1004,P06,3 Bedroom,1042,535,true
+P06-1005,P06,3 Bedroom,1125,535,true
+P06-1006,P06,3 Bedroom,976,535,true
+P06-1007,P06,3 Bedroom,1057,535,true
+P06-1008,P06,3 Bedroom,1012,535,true
+P06-1009,P06,3 Bedroom,1122,535,true
+P06-1010,P06,3 Bedroom,1008,535,true
+P06-1011,P06,3 Bedroom,959,535,true
+P06-1012,P06,3 Bedroom,1128,535,true
+P06-1101,P06,3 Bedroom,1131,535,true
+P06-1102,P06,3 Bedroom,962,535,true
+P06-1103,P06,3 Bedroom,1013,535,true
+P06-1104,P06,3 Bedroom,1088,535,true
+P07-0101,P07,Bachelor,455,535,false
+P07-0102,P07,Bachelor,458,535,false
+P07-0103,P07,Bachelor,447,535,false
+P07-0104,P07,Bachelor,386,535,false
+P07-0105,P07,Bachelor,418,535,false
+P07-0106,P07,Bachelor,404,535,false
+P07-0107,P07,Bachelor,404,535,false
+P07-0108,P07,Bachelor,402,535,false
+P07-0109,P07,Bachelor,390,535,false
+P07-0110,P07,Bachelor,383,535,false
+P07-0111,P07,Bachelor,414,535,false
+P07-0112,P07,Bachelor,458,535,false
+P07-0201,P07,Bachelor,390,535,false
+P07-0202,P07,Bachelor,382,535,false
+P07-0203,P07,Bachelor,385,535,false
+P07-0204,P07,Bachelor,395,535,false
+P07-0205,P07,Bachelor,426,535,false
+P07-0206,P07,Bachelor,434,535,false
+P07-0207,P07,Bachelor,442,535,false
+P07-0208,P07,Bachelor,404,535,false
+P07-0209,P07,Bachelor,426,535,false
+P07-0210,P07,Bachelor,379,535,false
+P07-0211,P07,Bachelor,454,535,false
+P07-0212,P07,Bachelor,425,535,false
+P07-0301,P07,Bachelor,440,535,false
+P07-0302,P07,Bachelor,393,535,false
+P07-0303,P07,Bachelor,421,535,false
+P07-0304,P07,Bachelor,458,535,false
+P07-0305,P07,Bachelor,393,535,false
+P07-0306,P07,1 Bedroom,647,535,false
+P07-0307,P07,1 Bedroom,562,535,false
+P07-0308,P07,1 Bedroom,559,535,false
+P07-0309,P07,1 Bedroom,599,535,false
+P07-0310,P07,1 Bedroom,601,535,false
+P07-0311,P07,1 Bedroom,663,535,false
+P07-0312,P07,1 Bedroom,571,535,false
+P07-0401,P07,1 Bedroom,668,535,false
+P07-0402,P07,1 Bedroom,576,535,false
+P07-0403,P07,1 Bedroom,559,535,false
+P07-0404,P07,1 Bedroom,623,535,false
+P07-0405,P07,1 Bedroom,595,535,false
+P07-0406,P07,1 Bedroom,650,535,false
+P07-0407,P07,1 Bedroom,576,535,false
+P07-0408,P07,1 Bedroom,566,535,false
+P07-0409,P07,1 Bedroom,631,535,false
+P07-0410,P07,1 Bedroom,629,535,false
+P07-0411,P07,1 Bedroom,573,535,false
+P07-0412,P07,1 Bedroom,653,535,false
+P07-0501,P07,1 Bedroom,640,535,false
+P07-0502,P07,1 Bedroom,621,535,false
+P07-0503,P07,1 Bedroom,608,535,false
+P07-0504,P07,1 Bedroom,648,535,false
+P07-0505,P07,1 Bedroom,615,535,false
+P07-0506,P07,1 Bedroom,574,535,false
+P07-0507,P07,1 Bedroom,677,535,false
+P07-0508,P07,1 Bedroom,596,535,false
+P07-0509,P07,1 Bedroom,582,535,false
+P07-0510,P07,1 Bedroom,673,535,false
+P07-0511,P07,1 Bedroom,560,535,false
+P07-0512,P07,1 Bedroom,607,535,false
+P07-0601,P07,1 Bedroom,641,535,false
+P07-0602,P07,1 Bedroom,641,535,false
+P07-0603,P07,1 Bedroom,591,535,false
+P07-0604,P07,1 Bedroom,670,535,false
+P07-0605,P07,1 Bedroom,610,535,false
+P07-0606,P07,1 Bedroom,641,535,false
+P07-0607,P07,1 Bedroom,648,535,false
+P07-0608,P07,1 Bedroom,663,535,false
+P07-0609,P07,1 Bedroom,663,535,false
+P07-0610,P07,1 Bedroom,673,535,false
+P07-0611,P07,1 Bedroom,576,535,false
+P07-0612,P07,1 Bedroom,598,535,false
+P07-0701,P07,1 Bedroom,664,535,false
+P07-0702,P07,1 Bedroom,558,535,false
+P07-0703,P07,1 Bedroom,637,535,false
+P07-0704,P07,1 Bedroom,633,535,false
+P07-0705,P07,1 Bedroom,617,535,false
+P07-0706,P07,1 Bedroom,623,535,false
+P07-0707,P07,1 Bedroom,590,535,false
+P07-0708,P07,1 Bedroom,605,535,false
+P07-0709,P07,1 Bedroom,651,535,false
+P07-0710,P07,1 Bedroom,661,535,false
+P07-0711,P07,1 Bedroom,662,535,false
+P07-0712,P07,1 Bedroom,588,535,false
+P07-0801,P07,1 Bedroom,616,535,false
+P07-0802,P07,1 Bedroom,653,535,false
+P07-0803,P07,1 Bedroom,561,535,false
+P07-0804,P07,1 Bedroom,656,535,false
+P07-0805,P07,1 Bedroom,678,535,false
+P07-0806,P07,1 Bedroom,665,535,false
+P07-0807,P07,1 Bedroom,629,535,false
+P07-0808,P07,1 Bedroom,573,535,false
+P07-0809,P07,1 Bedroom,621,535,false
+P07-0810,P07,1 Bedroom,569,535,false
+P07-0811,P07,1 Bedroom,609,535,false
+P07-0812,P07,1 Bedroom,590,535,false
+P07-0901,P07,1 Bedroom,611,535,false
+P07-0902,P07,1 Bedroom,570,535,false
+P07-0903,P07,1 Bedroom,615,535,false
+P07-0904,P07,1 Bedroom,588,535,false
+P07-0905,P07,1 Bedroom,622,535,false
+P07-0906,P07,1 Bedroom,576,535,false
+P07-0907,P07,1 Bedroom,612,535,false
+P07-0908,P07,1 Bedroom,587,535,false
+P07-0909,P07,1 Bedroom,660,535,false
+P07-0910,P07,1 Bedroom,609,535,false
+P07-0911,P07,1 Bedroom,610,535,false
+P07-0912,P07,1 Bedroom,580,535,false
+P07-1001,P07,1 Bedroom,634,535,false
+P07-1002,P07,1 Bedroom,616,535,false
+P07-1003,P07,1 Bedroom,592,535,false
+P07-1004,P07,1 Bedroom,677,535,false
+P07-1005,P07,1 Bedroom,674,535,false
+P07-1006,P07,1 Bedroom,586,535,false
+P07-1007,P07,1 Bedroom,573,535,false
+P07-1008,P07,1 Bedroom,603,535,false
+P07-1009,P07,1 Bedroom,578,535,false
+P07-1010,P07,1 Bedroom,637,535,false
+P07-1011,P07,1 Bedroom,643,535,false
+P07-1012,P07,1 Bedroom,602,535,false
+P07-1101,P07,1 Bedroom,586,535,false
+P07-1102,P07,1 Bedroom,617,535,false
+P07-1103,P07,1 Bedroom,591,535,false
+P07-1104,P07,1 Bedroom,568,535,false
+P07-1105,P07,1 Bedroom,602,535,false
+P07-1106,P07,1 Bedroom,567,535,false
+P07-1107,P07,1 Bedroom,646,535,false
+P07-1108,P07,1 Bedroom,562,535,false
+P07-1109,P07,1 Bedroom,566,535,false
+P07-1110,P07,1 Bedroom,675,535,false
+P07-1111,P07,1 Bedroom,625,535,false
+P07-1112,P07,2 Bedroom,826,535,false
+P07-1201,P07,2 Bedroom,878,535,false
+P07-1202,P07,2 Bedroom,859,535,false
+P07-1203,P07,2 Bedroom,768,535,false
+P07-1204,P07,2 Bedroom,832,535,false
+P07-1205,P07,2 Bedroom,801,535,false
+P07-1206,P07,2 Bedroom,838,535,false
+P07-1207,P07,2 Bedroom,836,535,false
+P07-1208,P07,2 Bedroom,885,535,false
+P07-1209,P07,2 Bedroom,887,535,false
+P07-1210,P07,2 Bedroom,878,535,false
+P07-1211,P07,2 Bedroom,908,535,false
+P07-1212,P07,2 Bedroom,827,535,false
+P07-1301,P07,2 Bedroom,852,535,false
+P07-1302,P07,2 Bedroom,920,535,false
+P07-1303,P07,2 Bedroom,904,535,false
+P07-1304,P07,2 Bedroom,825,535,false
+P07-1305,P07,2 Bedroom,886,535,false
+P07-1306,P07,2 Bedroom,890,535,false
+P07-1307,P07,2 Bedroom,914,535,false
+P07-1308,P07,2 Bedroom,790,535,false
+P07-1309,P07,2 Bedroom,779,535,false
+P07-1310,P07,2 Bedroom,852,535,false
+P07-1311,P07,2 Bedroom,765,535,false
+P07-1312,P07,2 Bedroom,836,535,false
+P07-1401,P07,2 Bedroom,896,535,false
+P07-1402,P07,2 Bedroom,833,535,false
+P07-1403,P07,2 Bedroom,786,535,false
+P07-1404,P07,2 Bedroom,870,535,false
+P07-1405,P07,2 Bedroom,878,535,false
+P07-1406,P07,2 Bedroom,928,535,false
+P07-1407,P07,2 Bedroom,889,535,false
+P07-1408,P07,2 Bedroom,788,535,false
+P07-1409,P07,2 Bedroom,813,535,false
+P07-1410,P07,2 Bedroom,773,535,false
+P07-1411,P07,2 Bedroom,844,535,false
+P07-1412,P07,2 Bedroom,822,535,false
+P07-1501,P07,2 Bedroom,827,535,false
+P07-1502,P07,2 Bedroom,828,535,false
+P07-1503,P07,2 Bedroom,869,535,false
+P07-1504,P07,2 Bedroom,798,535,false
+P07-1505,P07,2 Bedroom,924,535,false
+P07-1506,P07,2 Bedroom,778,535,false
+P07-1507,P07,2 Bedroom,917,535,false
+P07-1508,P07,2 Bedroom,878,535,false
+P07-1509,P07,2 Bedroom,778,535,false
+P07-1510,P07,2 Bedroom,798,535,false
+P07-1511,P07,2 Bedroom,928,535,false
+P07-1512,P07,2 Bedroom,900,535,false
+P07-1601,P07,2 Bedroom,829,535,false
+P07-1602,P07,2 Bedroom,768,535,false
+P07-1603,P07,2 Bedroom,839,535,false
+P07-1604,P07,2 Bedroom,820,535,false
+P07-1605,P07,2 Bedroom,781,535,false
+P07-1606,P07,2 Bedroom,770,535,false
+P07-1607,P07,2 Bedroom,808,535,false
+P07-1608,P07,2 Bedroom,812,535,false
+P07-1609,P07,2 Bedroom,862,535,false
+P07-1610,P07,2 Bedroom,863,535,false
+P07-1611,P07,2 Bedroom,844,535,false
+P07-1612,P07,2 Bedroom,766,535,false
+P07-1701,P07,2 Bedroom,898,535,false
+P07-1702,P07,2 Bedroom,907,535,false
+P07-1703,P07,2 Bedroom,905,535,false
+P07-1704,P07,2 Bedroom,916,535,false
+P07-1705,P07,2 Bedroom,896,535,false
+P07-1706,P07,2 Bedroom,922,535,false
+P07-1707,P07,2 Bedroom,899,535,false
+P07-1708,P07,2 Bedroom,900,535,false
+P07-1709,P07,3 Bedroom,1150,535,false
+P07-1710,P07,3 Bedroom,965,535,false
+P07-1711,P07,3 Bedroom,1059,535,false
+P07-1712,P07,3 Bedroom,964,535,false
+P07-1801,P07,3 Bedroom,975,535,false
+P07-1802,P07,3 Bedroom,1076,535,false
+P07-1803,P07,3 Bedroom,1026,535,false
+P07-1804,P07,3 Bedroom,1147,535,false
+P07-1805,P07,3 Bedroom,1115,535,false
+P07-1806,P07,3 Bedroom,1069,535,false
+P08-0101,P08,Bachelor,449,537,true
+P08-0102,P08,Bachelor,457,537,true
+P08-0103,P08,Bachelor,443,537,true
+P08-0104,P08,Bachelor,443,537,true
+P08-0105,P08,1 Bedroom,680,537,true
+P08-0106,P08,1 Bedroom,663,537,true
+P08-0107,P08,1 Bedroom,600,537,true
+P08-0108,P08,1 Bedroom,626,537,true
+P08-0109,P08,1 Bedroom,650,537,true
+P08-0110,P08,1 Bedroom,650,537,true
+P08-0111,P08,1 Bedroom,656,537,true
+P08-0112,P08,1 Bedroom,671,537,true
+P08-0201,P08,1 Bedroom,638,537,true
+P08-0202,P08,1 Bedroom,625,537,true
+P08-0203,P08,1 Bedroom,663,537,true
+P08-0204,P08,1 Bedroom,625,537,true
+P08-0205,P08,1 Bedroom,600,537,true
+P08-0206,P08,1 Bedroom,621,537,true
+P08-0207,P08,1 Bedroom,639,537,true
+P08-0208,P08,1 Bedroom,578,537,true
+P08-0209,P08,1 Bedroom,597,537,true
+P08-0210,P08,1 Bedroom,629,537,true
+P08-0211,P08,1 Bedroom,609,537,true
+P08-0212,P08,1 Bedroom,670,537,true
+P08-0301,P08,1 Bedroom,653,537,true
+P08-0302,P08,1 Bedroom,675,537,true
+P08-0303,P08,1 Bedroom,608,537,true
+P08-0304,P08,1 Bedroom,635,537,true
+P08-0305,P08,1 Bedroom,585,537,true
+P08-0306,P08,1 Bedroom,673,537,true
+P08-0307,P08,1 Bedroom,558,537,true
+P08-0308,P08,1 Bedroom,611,537,true
+P08-0309,P08,1 Bedroom,656,537,true
+P08-0310,P08,1 Bedroom,647,537,true
+P08-0311,P08,1 Bedroom,587,537,true
+P08-0312,P08,1 Bedroom,641,537,true
+P08-0401,P08,1 Bedroom,566,537,true
+P08-0402,P08,1 Bedroom,606,537,true
+P08-0403,P08,1 Bedroom,580,537,true
+P08-0404,P08,1 Bedroom,649,537,true
+P08-0405,P08,1 Bedroom,622,537,true
+P08-0406,P08,1 Bedroom,569,537,true
+P08-0407,P08,1 Bedroom,601,537,true
+P08-0408,P08,1 Bedroom,584,537,true
+P08-0409,P08,1 Bedroom,584,537,true
+P08-0410,P08,1 Bedroom,622,537,true
+P08-0411,P08,1 Bedroom,614,537,true
+P08-0412,P08,1 Bedroom,633,537,true
+P08-0501,P08,1 Bedroom,565,537,true
+P08-0502,P08,1 Bedroom,609,537,true
+P08-0503,P08,1 Bedroom,591,537,true
+P08-0504,P08,2 Bedroom,827,537,true
+P08-0505,P08,2 Bedroom,887,537,true
+P08-0506,P08,2 Bedroom,928,537,true
+P08-0507,P08,2 Bedroom,893,537,true
+P08-0508,P08,2 Bedroom,859,537,true
+P08-0509,P08,2 Bedroom,785,537,true
+P08-0510,P08,2 Bedroom,867,537,true
+P08-0511,P08,2 Bedroom,813,537,true
+P08-0512,P08,2 Bedroom,859,537,true
+P08-0601,P08,2 Bedroom,798,537,true
+P08-0602,P08,2 Bedroom,868,537,true
+P08-0603,P08,2 Bedroom,870,537,true
+P08-0604,P08,2 Bedroom,892,537,true
+P08-0605,P08,2 Bedroom,886,537,true
+P08-0606,P08,2 Bedroom,890,537,true
+P08-0607,P08,2 Bedroom,819,537,true
+P08-0608,P08,2 Bedroom,904,537,true
+P08-0609,P08,2 Bedroom,855,537,true
+P08-0610,P08,2 Bedroom,835,537,true
+P08-0611,P08,2 Bedroom,869,537,true
+P08-0612,P08,2 Bedroom,788,537,true
+P08-0701,P08,2 Bedroom,877,537,true
+P08-0702,P08,2 Bedroom,803,537,true
+P08-0703,P08,2 Bedroom,891,537,true
+P08-0704,P08,2 Bedroom,840,537,true
+P08-0705,P08,2 Bedroom,847,537,true
+P08-0706,P08,2 Bedroom,784,537,true
+P08-0707,P08,2 Bedroom,796,537,true
+P08-0708,P08,2 Bedroom,914,537,true
+P08-0709,P08,2 Bedroom,825,537,true
+P08-0710,P08,2 Bedroom,845,537,true
+P08-0711,P08,2 Bedroom,924,537,true
+P08-0712,P08,2 Bedroom,781,537,true
+P08-0801,P08,2 Bedroom,933,537,true
+P08-0802,P08,2 Bedroom,789,537,true
+P08-0803,P08,2 Bedroom,893,537,true
+P08-0804,P08,2 Bedroom,884,537,true
+P08-0805,P08,2 Bedroom,895,537,true
+P08-0806,P08,2 Bedroom,852,537,true
+P08-0807,P08,2 Bedroom,895,537,true
+P08-0808,P08,2 Bedroom,772,537,true
+P08-0809,P08,2 Bedroom,842,537,true
+P08-0810,P08,2 Bedroom,818,537,true
+P08-0811,P08,2 Bedroom,869,537,true
+P08-0812,P08,2 Bedroom,843,537,true
+P08-0901,P08,2 Bedroom,905,537,true
+P08-0902,P08,2 Bedroom,897,537,true
+P08-0903,P08,3 Bedroom,982,537,true
+P08-0904,P08,3 Bedroom,1000,537,true
+P08-0905,P08,3 Bedroom,1010,537,true
+P08-0906,P08,3 Bedroom,973,537,true
+P08-0907,P08,3 Bedroom,1137,537,true
+P08-0908,P08,3 Bedroom,1013,537,true
+P08-0909,P08,3 Bedroom,1111,537,true
+P08-0910,P08,3 Bedroom,979,537,true
+P08-0911,P08,3 Bedroom,1109,537,true
+P08-0912,P08,3 Bedroom,975,537,true
+P08-1001,P08,3 Bedroom,1129,537,true
+P08-1002,P08,3 Bedroom,1038,537,true
+P09-0101,P09,Bachelor,387,537,true
+P09-0102,P09,Bachelor,461,537,true
+P09-0103,P09,Bachelor,387,537,true
+P09-0104,P09,Bachelor,449,537,true
+P09-0105,P09,Bachelor,424,537,true
+P09-0106,P09,Bachelor,391,537,true
+P09-0107,P09,Bachelor,407,537,true
+P09-0108,P09,Bachelor,436,537,true
+P09-0109,P09,1 Bedroom,603,537,true
+P09-0110,P09,1 Bedroom,655,537,true
+P09-0111,P09,1 Bedroom,596,537,true
+P09-0112,P09,1 Bedroom,584,537,true
+P09-0201,P09,1 Bedroom,566,537,true
+P09-0202,P09,1 Bedroom,669,537,true
+P09-0203,P09,1 Bedroom,588,537,true
+P09-0204,P09,1 Bedroom,607,537,true
+P09-0205,P09,1 Bedroom,617,537,true
+P09-0206,P09,1 Bedroom,599,537,true
+P09-0207,P09,1 Bedroom,639,537,true
+P09-0208,P09,1 Bedroom,678,537,true
+P09-0209,P09,1 Bedroom,639,537,true
+P09-0210,P09,1 Bedroom,667,537,true
+P09-0211,P09,1 Bedroom,566,537,true
+P09-0212,P09,1 Bedroom,640,537,true
+P09-0301,P09,1 Bedroom,560,537,true
+P09-0302,P09,1 Bedroom,561,537,true
+P09-0303,P09,1 Bedroom,656,537,true
+P09-0304,P09,1 Bedroom,570,537,true
+P09-0305,P09,1 Bedroom,603,537,true
+P09-0306,P09,1 Bedroom,647,537,true
+P09-0307,P09,1 Bedroom,597,537,true
+P09-0308,P09,1 Bedroom,608,537,true
+P09-0309,P09,1 Bedroom,649,537,true
+P09-0310,P09,1 Bedroom,573,537,true
+P09-0311,P09,1 Bedroom,643,537,true
+P09-0312,P09,1 Bedroom,665,537,true
+P09-0401,P09,1 Bedroom,560,537,true
+P09-0402,P09,1 Bedroom,561,537,true
+P09-0403,P09,1 Bedroom,642,537,true
+P09-0404,P09,1 Bedroom,563,537,true
+P09-0405,P09,2 Bedroom,784,537,true
+P09-0406,P09,2 Bedroom,926,537,true
+P09-0407,P09,2 Bedroom,892,537,true
+P09-0408,P09,2 Bedroom,920,537,true
+P09-0409,P09,2 Bedroom,919,537,true
+P09-0410,P09,2 Bedroom,765,537,true
+P09-0411,P09,2 Bedroom,812,537,true
+P09-0412,P09,2 Bedroom,868,537,true
+P09-0501,P09,2 Bedroom,860,537,true
+P09-0502,P09,2 Bedroom,808,537,true
+P09-0503,P09,2 Bedroom,912,537,true
+P09-0504,P09,2 Bedroom,841,537,true
+P09-0505,P09,2 Bedroom,807,537,true
+P09-0506,P09,2 Bedroom,824,537,true
+P09-0507,P09,2 Bedroom,800,537,true
+P09-0508,P09,2 Bedroom,812,537,true
+P09-0509,P09,2 Bedroom,912,537,true
+P09-0510,P09,2 Bedroom,888,537,true
+P09-0511,P09,2 Bedroom,896,537,true
+P09-0512,P09,2 Bedroom,870,537,true
+P09-0601,P09,3 Bedroom,1145,537,true
+P09-0602,P09,3 Bedroom,960,537,true
+P09-0603,P09,3 Bedroom,1108,537,true
+P09-0604,P09,3 Bedroom,985,537,true
+P10-0101,P10,Bachelor,398,537,false
+P10-0102,P10,Bachelor,450,537,false
+P10-0103,P10,Bachelor,383,537,false
+P10-0104,P10,Bachelor,410,537,false
+P10-0105,P10,Bachelor,435,537,false
+P10-0106,P10,Bachelor,397,537,false
+P10-0107,P10,Bachelor,418,537,false
+P10-0108,P10,Bachelor,451,537,false
+P10-0109,P10,Bachelor,382,537,false
+P10-0110,P10,Bachelor,407,537,false
+P10-0111,P10,Bachelor,417,537,false
+P10-0112,P10,Bachelor,426,537,false
+P10-0201,P10,1 Bedroom,587,537,false
+P10-0202,P10,1 Bedroom,618,537,false
+P10-0203,P10,1 Bedroom,627,537,false
+P10-0204,P10,1 Bedroom,632,537,false
+P10-0205,P10,1 Bedroom,572,537,false
+P10-0206,P10,1 Bedroom,651,537,false
+P10-0207,P10,1 Bedroom,558,537,false
+P10-0208,P10,1 Bedroom,609,537,false
+P10-0209,P10,1 Bedroom,621,537,false
+P10-0210,P10,1 Bedroom,673,537,false
+P10-0211,P10,1 Bedroom,653,537,false
+P10-0212,P10,1 Bedroom,617,537,false
+P10-0301,P10,1 Bedroom,592,537,false
+P10-0302,P10,1 Bedroom,566,537,false
+P10-0303,P10,1 Bedroom,616,537,false
+P10-0304,P10,1 Bedroom,572,537,false
+P10-0305,P10,1 Bedroom,594,537,false
+P10-0306,P10,1 Bedroom,579,537,false
+P10-0307,P10,1 Bedroom,651,537,false
+P10-0308,P10,1 Bedroom,621,537,false
+P10-0309,P10,1 Bedroom,658,537,false
+P10-0310,P10,1 Bedroom,587,537,false
+P10-0311,P10,1 Bedroom,658,537,false
+P10-0312,P10,1 Bedroom,599,537,false
+P10-0401,P10,1 Bedroom,623,537,false
+P10-0402,P10,1 Bedroom,574,537,false
+P10-0403,P10,1 Bedroom,583,537,false
+P10-0404,P10,1 Bedroom,619,537,false
+P10-0405,P10,1 Bedroom,602,537,false
+P10-0406,P10,1 Bedroom,643,537,false
+P10-0407,P10,1 Bedroom,584,537,false
+P10-0408,P10,1 Bedroom,668,537,false
+P10-0409,P10,1 Bedroom,630,537,false
+P10-0410,P10,1 Bedroom,596,537,false
+P10-0411,P10,1 Bedroom,585,537,false
+P10-0412,P10,1 Bedroom,603,537,false
+P10-0501,P10,1 Bedroom,573,537,false
+P10-0502,P10,1 Bedroom,584,537,false
+P10-0503,P10,1 Bedroom,653,537,false
+P10-0504,P10,1 Bedroom,594,537,false
+P10-0505,P10,1 Bedroom,619,537,false
+P10-0506,P10,1 Bedroom,587,537,false
+P10-0507,P10,1 Bedroom,613,537,false
+P10-0508,P10,1 Bedroom,559,537,false
+P10-0509,P10,1 Bedroom,621,537,false
+P10-0510,P10,1 Bedroom,677,537,false
+P10-0511,P10,1 Bedroom,666,537,false
+P10-0512,P10,1 Bedroom,580,537,false
+P10-0601,P10,1 Bedroom,666,537,false
+P10-0602,P10,1 Bedroom,603,537,false
+P10-0603,P10,1 Bedroom,576,537,false
+P10-0604,P10,1 Bedroom,593,537,false
+P10-0605,P10,1 Bedroom,680,537,false
+P10-0606,P10,1 Bedroom,635,537,false
+P10-0607,P10,1 Bedroom,653,537,false
+P10-0608,P10,1 Bedroom,645,537,false
+P10-0609,P10,1 Bedroom,604,537,false
+P10-0610,P10,1 Bedroom,655,537,false
+P10-0611,P10,1 Bedroom,614,537,false
+P10-0612,P10,1 Bedroom,671,537,false
+P10-0701,P10,1 Bedroom,618,537,false
+P10-0702,P10,1 Bedroom,573,537,false
+P10-0703,P10,1 Bedroom,635,537,false
+P10-0704,P10,1 Bedroom,657,537,false
+P10-0705,P10,1 Bedroom,672,537,false
+P10-0706,P10,1 Bedroom,580,537,false
+P10-0707,P10,1 Bedroom,662,537,false
+P10-0708,P10,2 Bedroom,829,537,false
+P10-0709,P10,2 Bedroom,875,537,false
+P10-0710,P10,2 Bedroom,797,537,false
+P10-0711,P10,2 Bedroom,872,537,false
+P10-0712,P10,2 Bedroom,821,537,false
+P10-0801,P10,2 Bedroom,768,537,false
+P10-0802,P10,2 Bedroom,886,537,false
+P10-0803,P10,2 Bedroom,857,537,false
+P10-0804,P10,2 Bedroom,838,537,false
+P10-0805,P10,2 Bedroom,819,537,false
+P10-0806,P10,2 Bedroom,788,537,false
+P10-0807,P10,2 Bedroom,859,537,false
+P10-0808,P10,2 Bedroom,798,537,false
+P10-0809,P10,2 Bedroom,792,537,false
+P10-0810,P10,2 Bedroom,888,537,false
+P10-0811,P10,2 Bedroom,778,537,false
+P10-0812,P10,2 Bedroom,831,537,false
+P10-0901,P10,2 Bedroom,908,537,false
+P10-0902,P10,2 Bedroom,885,537,false
+P10-0903,P10,2 Bedroom,796,537,false
+P10-0904,P10,2 Bedroom,826,537,false
+P10-0905,P10,2 Bedroom,787,537,false
+P10-0906,P10,2 Bedroom,806,537,false
+P10-0907,P10,2 Bedroom,833,537,false
+P10-0908,P10,2 Bedroom,836,537,false
+P10-0909,P10,2 Bedroom,859,537,false
+P10-0910,P10,2 Bedroom,861,537,false
+P10-0911,P10,2 Bedroom,891,537,false
+P10-0912,P10,2 Bedroom,899,537,false
+P10-1001,P10,2 Bedroom,933,537,false
+P10-1002,P10,2 Bedroom,918,537,false
+P10-1003,P10,2 Bedroom,877,537,false
+P10-1004,P10,2 Bedroom,768,537,false
+P10-1005,P10,2 Bedroom,831,537,false
+P10-1006,P10,3 Bedroom,1023,537,false
+P10-1007,P10,3 Bedroom,1007,537,false
+P10-1008,P10,3 Bedroom,1142,537,false
+P10-1009,P10,3 Bedroom,1137,537,false
+P10-1010,P10,3 Bedroom,981,537,false
+P10-1011,P10,3 Bedroom,954,537,false
+P10-1012,P10,3 Bedroom,960,537,false
+P11-0101,P11,Bachelor,438,532,true
+P11-0102,P11,Bachelor,458,532,true
+P11-0103,P11,Bachelor,413,532,true
+P11-0104,P11,Bachelor,430,532,true
+P11-0105,P11,Bachelor,422,532,true
+P11-0106,P11,1 Bedroom,576,532,true
+P11-0107,P11,1 Bedroom,622,532,true
+P11-0108,P11,1 Bedroom,674,532,true
+P11-0109,P11,1 Bedroom,562,532,true
+P11-0110,P11,1 Bedroom,649,532,true
+P11-0111,P11,1 Bedroom,652,532,true
+P11-0112,P11,1 Bedroom,605,532,true
+P11-0201,P11,1 Bedroom,674,532,true
+P11-0202,P11,1 Bedroom,662,532,true
+P11-0203,P11,1 Bedroom,679,532,true
+P11-0204,P11,1 Bedroom,613,532,true
+P11-0205,P11,1 Bedroom,681,532,true
+P11-0206,P11,1 Bedroom,604,532,true
+P11-0207,P11,1 Bedroom,588,532,true
+P11-0208,P11,1 Bedroom,663,532,true
+P11-0209,P11,1 Bedroom,665,532,true
+P11-0210,P11,1 Bedroom,654,532,true
+P11-0211,P11,1 Bedroom,595,532,true
+P11-0212,P11,1 Bedroom,576,532,true
+P11-0301,P11,1 Bedroom,667,532,true
+P11-0302,P11,1 Bedroom,651,532,true
+P11-0303,P11,1 Bedroom,673,532,true
+P11-0304,P11,1 Bedroom,561,532,true
+P11-0305,P11,1 Bedroom,576,532,true
+P11-0306,P11,1 Bedroom,582,532,true
+P11-0307,P11,1 Bedroom,680,532,true
+P11-0308,P11,1 Bedroom,625,532,true
+P11-0309,P11,1 Bedroom,582,532,true
+P11-0310,P11,1 Bedroom,669,532,true
+P11-0311,P11,1 Bedroom,593,532,true
+P11-0312,P11,1 Bedroom,678,532,true
+P11-0401,P11,1 Bedroom,660,532,true
+P11-0402,P11,1 Bedroom,655,532,true
+P11-0403,P11,1 Bedroom,663,532,true
+P11-0404,P11,1 Bedroom,637,532,true
+P11-0405,P11,1 Bedroom,579,532,true
+P11-0406,P11,1 Bedroom,676,532,true
+P11-0407,P11,1 Bedroom,612,532,true
+P11-0408,P11,2 Bedroom,793,532,true
+P11-0409,P11,2 Bedroom,843,532,true
+P11-0410,P11,2 Bedroom,843,532,true
+P11-0411,P11,2 Bedroom,867,532,true
+P11-0412,P11,2 Bedroom,811,532,true
+P11-0501,P11,2 Bedroom,838,532,true
+P11-0502,P11,2 Bedroom,805,532,true
+P11-0503,P11,2 Bedroom,815,532,true
+P11-0504,P11,2 Bedroom,844,532,true
+P11-0505,P11,2 Bedroom,914,532,true
+P11-0506,P11,2 Bedroom,815,532,true
+P11-0507,P11,2 Bedroom,824,532,true
+P11-0508,P11,2 Bedroom,771,532,true
+P11-0509,P11,2 Bedroom,780,532,true
+P11-0510,P11,2 Bedroom,835,532,true
+P11-0511,P11,2 Bedroom,871,532,true
+P11-0512,P11,2 Bedroom,789,532,true
+P11-0601,P11,2 Bedroom,882,532,true
+P11-0602,P11,2 Bedroom,806,532,true
+P11-0603,P11,2 Bedroom,915,532,true
+P11-0604,P11,2 Bedroom,843,532,true
+P11-0605,P11,2 Bedroom,907,532,true
+P11-0606,P11,2 Bedroom,927,532,true
+P11-0607,P11,2 Bedroom,885,532,true
+P11-0608,P11,2 Bedroom,794,532,true
+P11-0609,P11,2 Bedroom,818,532,true
+P11-0610,P11,2 Bedroom,836,532,true
+P11-0611,P11,2 Bedroom,922,532,true
+P11-0612,P11,2 Bedroom,774,532,true
+P11-0701,P11,2 Bedroom,827,532,true
+P11-0702,P11,2 Bedroom,902,532,true
+P11-0703,P11,2 Bedroom,845,532,true
+P11-0704,P11,2 Bedroom,890,532,true
+P11-0705,P11,2 Bedroom,919,532,true
+P11-0706,P11,3 Bedroom,946,532,true
+P11-0707,P11,3 Bedroom,1010,532,true
+P11-0708,P11,3 Bedroom,1051,532,true
+P11-0709,P11,3 Bedroom,1106,532,true
+P11-0710,P11,3 Bedroom,1102,532,true
+P11-0711,P11,3 Bedroom,1056,532,true
+P11-0712,P11,3 Bedroom,1086,532,true
+P11-0801,P11,3 Bedroom,1065,532,true
+P11-0802,P11,3 Bedroom,1132,532,true
+P11-0803,P11,3 Bedroom,979,532,true
+P11-0804,P11,3 Bedroom,1142,532,true
+P12-0101,P12,Bachelor,392,532,true
+P12-0102,P12,Bachelor,387,532,true
+P12-0103,P12,Bachelor,430,532,true
+P12-0104,P12,1 Bedroom,597,532,true
+P12-0105,P12,1 Bedroom,574,532,true
+P12-0106,P12,1 Bedroom,559,532,true
+P12-0107,P12,1 Bedroom,601,532,true
+P12-0108,P12,1 Bedroom,678,532,true
+P12-0109,P12,1 Bedroom,572,532,true
+P12-0110,P12,1 Bedroom,634,532,true
+P12-0111,P12,1 Bedroom,607,532,true
+P12-0112,P12,1 Bedroom,670,532,true
+P12-0201,P12,1 Bedroom,668,532,true
+P12-0202,P12,1 Bedroom,616,532,true
+P12-0203,P12,1 Bedroom,647,532,true
+P12-0204,P12,1 Bedroom,598,532,true
+P12-0205,P12,1 Bedroom,626,532,true
+P12-0206,P12,1 Bedroom,572,532,true
+P12-0207,P12,1 Bedroom,568,532,true
+P12-0208,P12,1 Bedroom,620,532,true
+P12-0209,P12,1 Bedroom,605,532,true
+P12-0210,P12,1 Bedroom,655,532,true
+P12-0211,P12,1 Bedroom,559,532,true
+P12-0212,P12,1 Bedroom,665,532,true
+P12-0301,P12,1 Bedroom,610,532,true
+P12-0302,P12,1 Bedroom,611,532,true
+P12-0303,P12,1 Bedroom,673,532,true
+P12-0304,P12,1 Bedroom,652,532,true
+P12-0305,P12,1 Bedroom,643,532,true
+P12-0306,P12,1 Bedroom,585,532,true
+P12-0307,P12,1 Bedroom,558,532,true
+P12-0308,P12,1 Bedroom,598,532,true
+P12-0309,P12,1 Bedroom,654,532,true
+P12-0310,P12,1 Bedroom,659,532,true
+P12-0311,P12,1 Bedroom,588,532,true
+P12-0312,P12,1 Bedroom,573,532,true
+P12-0401,P12,1 Bedroom,570,532,true
+P12-0402,P12,1 Bedroom,568,532,true
+P12-0403,P12,1 Bedroom,607,532,true
+P12-0404,P12,1 Bedroom,576,532,true
+P12-0405,P12,1 Bedroom,605,532,true
+P12-0406,P12,1 Bedroom,561,532,true
+P12-0407,P12,1 Bedroom,643,532,true
+P12-0408,P12,1 Bedroom,611,532,true
+P12-0409,P12,1 Bedroom,663,532,true
+P12-0410,P12,1 Bedroom,607,532,true
+P12-0411,P12,1 Bedroom,672,532,true
+P12-0412,P12,1 Bedroom,625,532,true
+P12-0501,P12,1 Bedroom,657,532,true
+P12-0502,P12,1 Bedroom,679,532,true
+P12-0503,P12,1 Bedroom,646,532,true
+P12-0504,P12,1 Bedroom,673,532,true
+P12-0505,P12,1 Bedroom,677,532,true
+P12-0506,P12,2 Bedroom,834,532,true
+P12-0507,P12,2 Bedroom,807,532,true
+P12-0508,P12,2 Bedroom,785,532,true
+P12-0509,P12,2 Bedroom,818,532,true
+P12-0510,P12,2 Bedroom,781,532,true
+P12-0511,P12,2 Bedroom,782,532,true
+P12-0512,P12,2 Bedroom,918,532,true
+P12-0601,P12,2 Bedroom,866,532,true
+P12-0602,P12,2 Bedroom,910,532,true
+P12-0603,P12,2 Bedroom,849,532,true
+P12-0604,P12,2 Bedroom,827,532,true
+P12-0605,P12,2 Bedroom,910,532,true
+P12-0606,P12,2 Bedroom,791,532,true
+P12-0607,P12,2 Bedroom,809,532,true
+P12-0608,P12,2 Bedroom,846,532,true
+P12-0609,P12,2 Bedroom,778,532,true
+P12-0610,P12,2 Bedroom,905,532,true
+P12-0611,P12,2 Bedroom,839,532,true
+P12-0612,P12,2 Bedroom,874,532,true
+P12-0701,P12,2 Bedroom,820,532,true
+P12-0702,P12,2 Bedroom,767,532,true
+P12-0703,P12,2 Bedroom,905,532,true
+P12-0704,P12,2 Bedroom,841,532,true
+P12-0705,P12,2 Bedroom,823,532,true
+P12-0706,P12,2 Bedroom,810,532,true
+P12-0707,P12,2 Bedroom,844,532,true
+P12-0708,P12,2 Bedroom,771,532,true
+P12-0709,P12,2 Bedroom,844,532,true
+P12-0710,P12,2 Bedroom,814,532,true
+P12-0711,P12,2 Bedroom,789,532,true
+P12-0712,P12,2 Bedroom,829,532,true
+P12-0801,P12,2 Bedroom,821,532,true
+P12-0802,P12,2 Bedroom,858,532,true
+P12-0803,P12,2 Bedroom,914,532,true
+P12-0804,P12,2 Bedroom,771,532,true
+P12-0805,P12,2 Bedroom,854,532,true
+P12-0806,P12,2 Bedroom,905,532,true
+P12-0807,P12,2 Bedroom,779,532,true
+P12-0808,P12,2 Bedroom,816,532,true
+P12-0809,P12,3 Bedroom,1151,532,true
+P12-0810,P12,3 Bedroom,1032,532,true
+P12-0811,P12,3 Bedroom,1131,532,true
+P12-0812,P12,3 Bedroom,1119,532,true
+P12-0901,P12,3 Bedroom,1051,532,true
+P12-0902,P12,3 Bedroom,1103,532,true
+P12-0903,P12,3 Bedroom,1080,532,true
+P12-0904,P12,3 Bedroom,1109,532,true
+P12-0905,P12,3 Bedroom,1057,532,true
+P12-0906,P12,3 Bedroom,1089,532,true
