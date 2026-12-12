@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: mart_market_cma_year
+    description: "Market lens. One row per CMA and year from CMHC, StatCan and Bank of Canada data."
+    columns:
+      - name: cma_code
+        data_tests: [not_null, {relationships: {arguments: {to: ref('cma_reference'), field: cma_code}}}]
+      - name: year
+        data_tests: [not_null]
+      - name: vacancy_rate
+        data_tests:
+          - value_in_range: {arguments: {min_value: 0, max_value: 30}}
+      - name: rent_to_income_2br
+        data_tests:
+          - value_in_range: {arguments: {min_value: 0.05, max_value: 1.0}}
+    data_tests:
+      - unique_combination: {arguments: {columns: [cma_code, year]}}
+
+  - name: mart_portfolio_month
+    description: "Operator lens (fictional operator). One row per property and month."
+    columns:
+      - name: property_id
+        data_tests: [not_null, {relationships: {arguments: {to: ref('dim_property'), field: property_id}}}]
+      - name: physical_occupancy
+        data_tests:
+          - value_in_range: {arguments: {min_value: 0, max_value: 1}}
+      - name: economic_occupancy
+        data_tests:
+          - value_in_range: {arguments: {min_value: 0, max_value: 1}}
+    data_tests:
+      - unique_combination: {arguments: {columns: [property_id, month]}}
+
+  - name: mart_portfolio_year
+    columns:
+      - name: year
+        data_tests: [unique, not_null]
+
+  - name: mart_loss_to_lease
+    data_tests:
+      - unique_combination: {arguments: {columns: [property_id, unit_type]}}
+
+  - name: dim_property
+    columns:
+      - name: property_id
+        data_tests: [unique, not_null]
+  - name: dim_unit
+    columns:
+      - name: unit_id
+        data_tests: [unique, not_null]
+      - name: unit_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Bachelor', '1 Bedroom', '2 Bedroom', '3 Bedroom']
+  - name: dim_cma
+    columns:
+      - name: cma_code
+        data_tests: [unique, not_null]
+  - name: dim_month
+    columns:
+      - name: month
+        data_tests: [unique, not_null]

@@ -1,0 +1,4 @@
+source,defect,expected_rows,note
+leases,lease_end_before_start,5,keyed in wrong in the PMS; end date ignored
+rent_roll,duplicate_row,37,export wrote some rows twice
+rent_roll,rent_in_cents,124,Bramalea Commons (P06) for July 2023 exported in cents

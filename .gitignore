@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.duckdb
+*.duckdb.wal
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+logs/
+# Bronze is large (whole StatCan tables) and re-downloadable; data/sources.json keeps each
+# file's URL, size and SHA-256. The synthetic exports are regenerated from a fixed seed.
+data/raw/
+data/raw_synthetic/

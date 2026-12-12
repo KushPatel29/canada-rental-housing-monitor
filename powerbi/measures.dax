@@ -1,0 +1,82 @@
+// Canada Rental Housing Monitor: DAX measures
+// Paste into a "_Measures" table in Power BI Desktop after loading data/gold (see powerbi/README.md).
+// Every rate is a ratio of sums, never an average of ratios, so it rolls up correctly from
+// property-month to building, CMA, year and portfolio.
+
+// ---------- Operator lens (fact: mart_portfolio_month, FICTIONAL operator) ----------
+Units = SUM ( mart_portfolio_month[units] )
+Occupied Units = SUM ( mart_portfolio_month[occupied_units] )
+Physical Occupancy % = DIVIDE ( [Occupied Units], [Units] )
+
+GPR = SUM ( mart_portfolio_month[gross_potential_rent] )
+Loss to Lease = SUM ( mart_portfolio_month[loss_to_lease] )
+Vacancy Loss = SUM ( mart_portfolio_month[vacancy_loss] )
+Rent Charged = SUM ( mart_portfolio_month[rent_charged] )
+Other Income = SUM ( mart_portfolio_month[other_income] )
+Bad Debt = SUM ( mart_portfolio_month[bad_debt] )
+EGI = SUM ( mart_portfolio_month[effective_gross_income] )
+Opex = SUM ( mart_portfolio_month[operating_expenses] )
+NOI = SUM ( mart_portfolio_month[net_operating_income] )
+
+Loss to Lease % = DIVIDE ( [Loss to Lease], [GPR] )
+Vacancy Loss % = DIVIDE ( [Vacancy Loss], [GPR] )
+Bad Debt % = DIVIDE ( [Bad Debt], [Rent Charged] )
+Economic Occupancy % = DIVIDE ( [Rent Charged], [GPR] )
+NOI Margin % = DIVIDE ( [NOI], [EGI] )
+Opex per Unit per Month = DIVIDE ( [Opex], [Units] )
+
+// Balances are point-in-time: take the last month in the filter context, not a sum over months.
+Last Month in Context = MAX ( dim_month[month_start] )
+Arrears = CALCULATE ( SUM ( mart_portfolio_month[arrears] ), dim_month[month_start] = [Last Month in Context] )
+Arrears 0-30 = CALCULATE ( SUM ( mart_portfolio_month[aged_0_30] ), dim_month[month_start] = [Last Month in Context] )
+Arrears 31-60 = CALCULATE ( SUM ( mart_portfolio_month[aged_31_60] ), dim_month[month_start] = [Last Month in Context] )
+Arrears 61-90 = CALCULATE ( SUM ( mart_portfolio_month[aged_61_90] ), dim_month[month_start] = [Last Month in Context] )
+Arrears 90+ = CALCULATE ( SUM ( mart_portfolio_month[aged_over_90] ), dim_month[month_start] = [Last Month in Context] )
+Arrears 60+ % = DIVIDE ( [Arrears 61-90] + [Arrears 90+], [Arrears] )
+Arrears as Months of Rent =
+VAR lastRent = CALCULATE ( [Rent Charged], dim_month[month_start] = [Last Month in Context] )
+RETURN DIVIDE ( [Arrears], lastRent )
+
+// Time intelligence (dim_month is marked as the date table on month_start)
+NOI PY = CALCULATE ( [NOI], SAMEPERIODLASTYEAR ( dim_month[month_start] ) )
+NOI YoY % = DIVIDE ( [NOI] - [NOI PY], [NOI PY] )
+NOI YTD = TOTALYTD ( [NOI], dim_month[month_start] )
+
+// Same-property: only buildings that were open for every month of both this period and last year.
+Same-Property NOI YoY % =
+VAR props =
+    FILTER (
+        VALUES ( dim_property[property_id] ),
+        CALCULATE ( COUNTROWS ( mart_portfolio_month ), SAMEPERIODLASTYEAR ( dim_month[month_start] ) )
+            = CALCULATE ( COUNTROWS ( mart_portfolio_month ) )
+            && CALCULATE ( COUNTROWS ( mart_portfolio_month ) ) > 0
+    )
+VAR cur = CALCULATE ( [NOI], props )
+VAR prior = CALCULATE ( [NOI], props, SAMEPERIODLASTYEAR ( dim_month[month_start] ) )
+RETURN DIVIDE ( cur - prior, prior )
+
+// Mark-to-market (fact: mart_loss_to_lease, latest month only)
+Annual Mark-to-Market = SUM ( mart_loss_to_lease[annual_mark_to_market] )
+In-Place Rent vs Market % =
+DIVIDE (
+    SUMX ( mart_loss_to_lease, mart_loss_to_lease[avg_in_place_rent] * mart_loss_to_lease[occupied_units] ),
+    SUMX ( mart_loss_to_lease, mart_loss_to_lease[avg_market_rent] * mart_loss_to_lease[occupied_units] )
+) - 1
+
+// ---------- Market lens (fact: mart_market_cma_year, REAL public data) ----------
+Avg 2BR Rent = AVERAGE ( mart_market_cma_year[avg_rent_2br] )   // one row per CMA-year; use with a CMA on the axis
+Vacancy Rate % = DIVIDE ( AVERAGE ( mart_market_cma_year[vacancy_rate] ), 100 )
+Rent to Income % = AVERAGE ( mart_market_cma_year[rent_to_income_2br] )
+Over 30% Affordability Line = IF ( [Rent to Income %] > 0.30, 1, 0 )
+Completions = SUM ( mart_market_cma_year[completions] )
+Completions per 100 New Residents = AVERAGE ( mart_market_cma_year[completions_per_100_new_residents] )
+2BR Rent Growth % = AVERAGE ( mart_market_cma_year[rent_growth_2br] )
+5Y Mortgage Rate % = DIVIDE ( AVERAGE ( mart_market_cma_year[mortgage_5y_pct] ), 100 )
+
+// Bridge: how the fictional operator's new leases move against the real market
+New Lease Rent Growth % = AVERAGE ( mart_new_lease_vs_market[new_lease_rent_growth] )
+CMHC Rent Growth % = AVERAGE ( mart_new_lease_vs_market[cmhc_rent_growth] )
+New Lease Spread to Market (pts) = [New Lease Rent Growth %] - [CMHC Rent Growth %]
+
+// ---------- Data quality ----------
+Defect Rows = SUM ( mart_data_quality[rows_affected] )

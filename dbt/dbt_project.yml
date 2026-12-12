@@ -1,0 +1,36 @@
+name: rental_monitor
+version: "1.0.0"
+config-version: 2
+profile: rental_monitor
+
+model-paths: ["models"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  rental_monitor:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      # Gold: each mart is also written as a CSV that Power BI loads.
+      +materialized: external
+      +format: csv
+
+seeds:
+  rental_monitor:
+    +quote_columns: false
+    cma_reference:
+      +column_types:
+        cma_code: varchar
+    rent_guideline:
+      +column_types:
+        year: integer
+        guideline_rate: double
+    expected_export_defects:
+      +column_types:
+        expected_rows: integer

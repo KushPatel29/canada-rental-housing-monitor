@@ -1,0 +1,10 @@
+line-length = 120
+target-version = "py312"
+
+[lint]
+per-file-ignores = { "tests/fixtures/make_fixtures.py" = ["E501"] }
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E402"]
+
+[lint.isort]
+known-first-party = ["extract", "sources", "fetch_sources", "generate_portfolio", "make_fixtures", "conftest"]

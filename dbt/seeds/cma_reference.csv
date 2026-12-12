@@ -1,0 +1,16 @@
+cma_code,cma_name,province,region,in_operator_footprint
+535,Toronto,ON,Ontario,true
+537,Hamilton,ON,Ontario,true
+532,Oshawa,ON,Ontario,true
+505,Ottawa-Gatineau (Ontario part),ON,Ontario,false
+541,Kitchener-Cambridge-Waterloo,ON,Ontario,false
+555,London,ON,Ontario,false
+462,Montréal,QC,Quebec,false
+421,Québec,QC,Quebec,false
+933,Vancouver,BC,British Columbia,false
+935,Victoria,BC,British Columbia,false
+915,Kelowna,BC,British Columbia,false
+825,Calgary,AB,Prairies,false
+835,Edmonton,AB,Prairies,false
+602,Winnipeg,MB,Prairies,false
+205,Halifax,NS,Atlantic,false

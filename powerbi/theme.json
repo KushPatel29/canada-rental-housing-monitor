@@ -1,0 +1,15 @@
+{
+  "name": "Rental Housing Monitor",
+  "dataColors": ["#257de0", "#f47230", "#00b894", "#f2a600", "#8a63d2", "#b8b8b8"],
+  "background": "#ffffff",
+  "foreground": "#191919",
+  "tableAccent": "#257de0",
+  "good": "#00b894",
+  "neutral": "#f2a600",
+  "bad": "#d64545",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#191919"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#666666"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#191919"}
+  }
+}
