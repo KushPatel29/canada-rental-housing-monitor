@@ -106,14 +106,18 @@ STATCAN_TABLES: dict[str, dict] = {
         "unit": "persons",
     },
     "income": {
-        "pid": "11100190",
+        # T1 family file (tax returns): covers every CMA. Table 11-10-0190 (survey) covers
+        # only the eight largest, so it cannot give Hamilton, Oshawa or Victoria.
+        "pid": "11100009",
         "title_has": ["income"],
         "frequency": "annual",
         "filters": {
-            "Income concept": ["Median after-tax income"],
-            "Economic family type": [
-                "Economic families and persons not in an economic family",
+            "Family type": [
+                "Census families including couple families and lone-parent families",
+                "All census families",
+                "Total all families",
             ],
+            "Income characteristics": ["Median after-tax income", "Median total income"],
         },
         "keep_dims": [],
         "value_range": (10_000, 300_000),

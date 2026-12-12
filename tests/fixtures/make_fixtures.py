@@ -22,7 +22,7 @@ TITLES = {
     "34100127": "Canada Mortgage and Housing Corporation, vacancy rates, apartment structures of six units and over, privately initiated in census metropolitan areas",
     "34100154": "Canada Mortgage and Housing Corporation, housing starts, under construction and completions, census metropolitan areas, monthly",
     "17100148": "Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
-    "11100190": "Market income, government transfers, total income, income tax and after-tax income by economic family type",
+    "11100009": "Selected income characteristics of census families by family type",
     "18100205": "New housing price index, monthly",
 }
 STANDARD_TAIL = ["UOM", "UOM_ID", "SCALAR_FACTOR", "SCALAR_ID", "VECTOR", "COORDINATE",
@@ -59,12 +59,12 @@ def _rows(pid: str, rng: np.random.Generator) -> pd.DataFrame:
                     for i, y in enumerate(annual):
                         out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Gender": g, "Age group": a,
                                     "VALUE": int(1_000_000 * base * 1.02 ** i)})
-        elif pid == "11100190":
-            for c in ["Median after-tax income", "Average after-tax income"]:
-                for f in ["Economic families and persons not in an economic family", "Couple families"]:
+        elif pid == "11100009":
+            for c in ["Median after-tax income", "Median total income"]:
+                for f in ["Census families including couple families and lone-parent families", "Couple families"]:
                     for i, y in enumerate(annual):
-                        out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Income concept": c,
-                                    "Economic family type": f, "VALUE": int(60000 * base * 1.03 ** i)})
+                        out.append({"REF_DATE": y, "GEO": geo, "DGUID": dguid, "Income characteristics": c,
+                                    "Family type": f, "VALUE": int(60000 * base * 1.03 ** i)})
         elif pid == "18100205":
             for k in ["Total (house and land)", "House only"]:
                 for i, mth in enumerate(monthly):
